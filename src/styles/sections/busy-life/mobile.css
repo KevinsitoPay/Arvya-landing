@@ -1,0 +1,74 @@
+@media (max-width: 640px) {
+  .pills {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 18px !important;
+  }
+
+  .pills li {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 12px 22px !important;
+    font-weight: 600;
+    font-size: 15px;
+  }
+
+  .pills svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .busy h2 {
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 50px;
+    font-weight: 600;
+    margin-bottom: 14px !important;
+  }
+
+  .busy .body {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #2c2525;
+    margin: 0 0 12px !important;
+  }
+
+  .busy {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .bsub {
+    font-size: 16px !important;
+    font-weight: 700;
+    margin: 0 0 10px !important;
+  }
+
+  .busy .body.strong {
+    font-weight: 700;
+    color: var(--coral);
+  }
+
+  .phone-wrap {
+    zoom: 0.72;
+    margin: 10px auto 0 !important;
+    margin-top: 16px !important;
+  }
+
+  .busy-in {
+    gap: 0 !important;
+    row-gap: 0 !important;
+  }
+
+  .phone {
+    aspect-ratio: 9/15.6 !important;
+    height: auto !important;
+  }
+
+  #busy-title {
+    font-size: 54px !important;
+  }
+}

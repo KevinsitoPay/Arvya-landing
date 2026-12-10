@@ -1,0 +1,26 @@
+---
+import Icon from '../ui/Icon.astro';
+import { mainMenu } from '../../data/navigation';
+---
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#inicio" aria-label="Arvya, inicio">
+      <img src="/assets/brand/wordmark.svg" alt="Arvya" width="372" height="74" />
+      <small>Holistic Fitness Coaching by <strong>Sofía Aldrete</strong></small>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="menu">
+      {mainMenu.map((item, i) => (
+        <li><a href={item.href} class={i === 0 ? 'active' : undefined}>{item.label}</a></li>
+      ))}
+    </ul>
+    <a class="nav-cta" href="#cuestionario">Comienza ahora <Icon name="arrow" /></a>
+  </div>
+</header>
+
+<script>
+  import '../../scripts/header';
+</script>

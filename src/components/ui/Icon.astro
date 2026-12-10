@@ -1,0 +1,28 @@
+---
+import { icons, type IconName } from '../../icons/icons';
+import type { HTMLAttributes } from 'astro/types';
+
+interface Props extends HTMLAttributes<'svg'> {
+  name: IconName;
+  /** Grosor de la línea. */
+  stroke?: number;
+  /** Esquinas sin redondear. */
+  sharp?: boolean;
+  /** Sin atributos de pintado: el color lo pone el CSS. */
+  plain?: boolean;
+}
+
+const { name, stroke = 1.8, plain = false, sharp = false, ...attrs } = Astro.props;
+const icon = icons[name];
+const paint = plain
+  ? {}
+  : {
+      fill: 'none',
+      stroke: 'currentColor',
+      'stroke-width': stroke,
+      'stroke-linecap': 'round' as const,
+      'stroke-linejoin': sharp ? undefined : ('round' as const),
+    };
+---
+
+<svg viewBox={icon.viewBox} {...paint} {...attrs} aria-hidden="true" set:html={icon.body} />

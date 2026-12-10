@@ -1,0 +1,45 @@
+---
+import Icon from '../ui/Icon.astro';
+
+const stats = [
+  { icon: 'community', value: '+500', label: ['Mujeres ', 'en la comunidad'] },
+  { icon: 'barsAlt', value: '+1,200', label: ['Rutinas ', 'completadas'] },
+  { icon: 'heartAlt', value: '95%', label: ['Satisfacción ', 'de nuestras alumnas'] },
+] as const;
+---
+
+<section class="meet" id="sobre-mi" aria-labelledby="meet-title">
+  <div class="meet-in" data-reveal>
+    <div class="meet-top">
+      <div class="meet-txt">
+        <div class="eyebrow reveal">THE GIRL BEHIND ARVYA</div>
+        <h2 id="meet-title" class="reveal" style="--d:1">Meet <em>Sofía Aldrete.</em></h2>
+        <div class="reveal" style="--d:2">
+          <p class="lb">Siempre he creído que el movimiento tiene el poder de transformar mucho más que nuestro cuerpo.</p>
+          <p>Durante años he acompañado a mujeres a descubrir su fuerza, alcanzar sus objetivos y sentirse más seguras de sí mismas.</p>
+          <p>Y si algo he aprendido en este camino, es que los cambios más importantes van mucho más allá de lo físico. Están en los hábitos que construimos, en nuestra mentalidad y en la manera en que aprendemos a cuidarnos.</p>
+          <p class="hl"><b>ARVYA</b> es el resultado de mi propia evolución, una plataforma creada con un método que integra lo esencial para nuestro bienestar: <strong>cuerpo, mente y alma.</strong></p>
+        </div>
+      </div>
+      <div class="bubble reveal" style="--d:2" data-depth="8">
+        <i class="sph a"></i><i class="sph b"></i><i class="sph c"></i><i class="sph d"></i><i class="sph e"></i>
+        <div class="glass"></div>
+        <div class="yrs"><Icon name="dumbbell" stroke={1.5} /><b>+8 años</b><small>Acompañando<br />a mujeres</small></div>
+        <img src="/assets/sofia.webp?v=11" alt="Sofía Aldrete sentada, sonriendo" width="752" height="812" />
+      </div>
+      <div class="meet-foot">
+        <ul class="stats reveal" style="--d:3">
+          {stats.map((s) => (
+            <li>
+              <Icon name={s.icon} stroke={1.5} />
+              <span><b>{s.value}</b><small>{s.label[0]}<br />{s.label[1]}</small></span>
+            </li>
+          ))}
+        </ul>
+        <div class="sign reveal" style="--d:3">
+          <a href="#instagram" aria-label="Instagram de Sofía"><Icon name="instagram" /></a><i></i><span>CERTIFIED PERSONAL TRAINER &amp; FOUNDER OF ARVYA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

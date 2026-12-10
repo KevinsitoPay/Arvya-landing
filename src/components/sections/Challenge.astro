@@ -1,0 +1,42 @@
+---
+import Icon from '../ui/Icon.astro';
+import Waves from '../ui/Waves.astro';
+
+const features = [
+  { icon: 'dumbbell', title: 'Workouts guiados', text: 'Entrenamientos con intención y enfoque.' },
+  { icon: 'target', title: 'Resultados reales', text: 'Fuerza, definición y estabilidad.' },
+  { icon: 'lotus', title: 'Dondequiera que estés', text: 'Constancia que se adapta a tu vida.' },
+] as const;
+---
+
+<section class="challenge" id="programas" aria-labelledby="ch-title">
+  <Waves />
+  <div class="ch-in" data-reveal>
+    <div class="ch-photo reveal" style="--d:0" data-depth="-4">
+      <picture>
+        <source media="(max-width:1024px)" srcset="/assets/challenge-cut.webp?v=1" />
+        <img src="/assets/challenge.webp?v=24" alt="Una entrenadora corrige la postura de una alumna durante una zancada con mancuernas" loading="lazy" />
+      </picture>
+    </div>
+    <div class="ch-copy">
+      <p class="eyebrow reveal" style="--d:0">21 days to build your strong girl habits.</p>
+      <h2 id="ch-title" class="reveal" style="--d:1">Grow Lower,<br />Sculpt Upper.</h2>
+      <p class="body reveal" style="--d:2">
+        Un reto diseñado para mujeres que buscan desarrollar masa muscular en glúteos y piernas, mientras definen su tren superior.
+      </p>
+      <p class="body reveal" style="--d:3">
+        Entrenamientos estratégicos con una metodología que te ayudará a darle intención a cada workout y comenzar a construir el hábito de entrenar y mantenerte constante.
+      </p>
+      <a class="join jc reveal" style="--d:4" href="#reto">
+        <span class="jc-i"><Icon name="calendar" stroke={1.5} /></span>
+        <span class="jc-t"><small>Join the challenge</small><b>Reto de 21 días</b></span>
+        <Icon name="arrow" />
+      </a>
+      <ul class="feats reveal" style="--d:5">
+        {features.map((f) => (
+          <li><Icon name={f.icon} stroke={1.5} /><span><b>{f.title}</b>{f.text}</span></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

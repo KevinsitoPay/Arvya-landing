@@ -1,0 +1,65 @@
+---
+import Icon from '../ui/Icon.astro';
+import Waves from '../ui/Waves.astro';
+
+const cards = [
+  {
+    image: '/assets/wx1.webp?v=3',
+    alt: 'Mujer en postura de cobra estirando sobre su tapete de yoga',
+    icon: 'dumbbell',
+    title: ['Entrenamiento ', 'femenino'],
+    text: 'Rutinas diseñadas para el cuerpo femenino, adaptadas a tus metas y estilo de vida.',
+  },
+  {
+    image: '/assets/wx2.webp?v=3',
+    alt: 'Plato de salmón a la plancha con aguacate, tomate y verdes',
+    icon: 'lotus',
+    title: ['Bienestar ', 'con respaldo'],
+    text: 'Un equipo de profesionales, liderado por Sofía Aldrete, entrenadora certificada, junto a especialistas en nutrición y psicología, para acompañarte más allá del ejercicio.',
+  },
+  {
+    image: '/assets/wx3.webp?v=3',
+    alt: 'Mujer escribiendo en su diario junto a un vaso de agua',
+    icon: 'lotus',
+    title: ['Conexiones ', 'que inspiran'],
+    text: 'Una red de mujeres de distintas profesiones, donde puedes descubrir talentos, encontrar servicios, colaborar y crecer juntas.',
+  },
+] as const;
+---
+
+<section class="wxc" id="dentro" aria-labelledby="wxc-title">
+  <Waves />
+  <div class="wxc-in" data-reveal>
+    <p class="eyebrow ln reveal">Mucho más que fitness.</p>
+    <h2 id="wxc-title" class="reveal" style="--d:1">A space to move,<br /><em>connect &amp; evolve.</em></h2>
+    <p class="body reveal" style="--d:2">
+      Descubre un universo de bienestar femenino donde el entrenamiento, el acompañamiento de especialistas y una comunidad de mujeres se unen para ayudarte a alcanzar tus metas, conectar y crecer en todos los aspectos de tu vida.
+    </p>
+    <i class="rule reveal" style="--d:2"></i>
+    <div class="xtrack" id="xtrack">
+      {cards.map((card, i) => (
+        <article class="xcard reveal" style={`--d:${i + 2}`} data-i={i}>
+          <div class="xph"><img src={card.image} alt={card.alt} width="500" height="380" loading="lazy" /></div>
+          <div class="xb">
+            <Icon name={card.icon} stroke={1.5} />
+            <h3>{card.title[0]}<br />{card.title[1]}</h3>
+            <p>{card.text}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="xnav reveal" style="--d:4">
+      <button type="button" id="xPrev" aria-label="Anterior"><Icon name="chevronLeft" /></button>
+      <span class="dots" id="xDots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+      <button type="button" id="xNext" aria-label="Siguiente"><Icon name="chevronRight" /></button>
+    </div>
+    <div class="xcta reveal" style="--d:5">
+      <a class="cta-coral soft" href="#cuestionario">Sé parte de ARVYA <Icon name="arrow" /></a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../../scripts/inside';
+  import '../../scripts/mobile-carousel';
+</script>

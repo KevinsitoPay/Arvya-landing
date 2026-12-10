@@ -1,0 +1,232 @@
+.tst {
+  position: relative;
+  padding: 80px 0 110px;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.tst-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  container-type: inline-size;
+  position: relative;
+}
+
+.tstage {
+  position: relative;
+  aspect-ratio: 829/470;
+  width: 100%;
+}
+
+.tst-txt {
+  position: absolute;
+  left: 4%;
+  top: 9%;
+  z-index: 2;
+  width: 62%;
+}
+
+.tst .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 2.2cqw;
+  width: max-content;
+  color: var(--ink);
+}
+
+.tst .eyebrow:before {
+  content: "";
+  height: 1px;
+  width: 5cqw;
+  background: linear-gradient(90deg, transparent, var(--coral));
+}
+
+.tst .eyebrow:after {
+  content: "";
+  height: 1px;
+  width: 5cqw;
+  background: linear-gradient(90deg, transparent, var(--coral));
+  transform: scaleX(-1);
+}
+
+.tst h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(40px, 6.6cqw, 86px);
+  line-height: 0.96;
+  margin: 0 0 1.8cqw;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.tst h2 em {
+  font-style: italic;
+  color: var(--coral);
+  background: linear-gradient(100deg, var(--coral) 35%, #f3978c 50%, var(--coral) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s ease-in-out infinite;
+}
+
+.tst p.body {
+  font-size: clamp(14px, 1.55cqw, 19px);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 46ch;
+}
+
+.tst p.body b {
+  font-weight: 500;
+  color: #c9474d;
+}
+
+.tst-silk {
+  position: absolute;
+  left: -4%;
+  top: -8%;
+  width: 108%;
+  height: 114%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.tst-photo {
+  -webkit-mask-image: linear-gradient(90deg, #000 95%, transparent), linear-gradient(#000 96%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, #000 95%, transparent), linear-gradient(#000 96%, transparent);
+  mask-composite: intersect;
+  position: absolute;
+  left: 15.7%;
+  top: 5.95%;
+  width: 84.3%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.tst-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: none !important;
+  filter: none !important;
+}
+
+.tcards {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.tcard {
+  position: absolute;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  overflow: hidden;
+  isolation: isolate;
+  border-color: rgba(255, 255, 255, 0.85);
+  top: 56%;
+  height: auto;
+  width: 25.6%;
+  padding: 2cqw 2.2cqw;
+  border-radius: 2.4cqw;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+  box-shadow:
+    0 26px 50px -28px rgba(170, 80, 95, 0.45),
+    0 2px 6px rgba(200, 120, 130, 0.08),
+    inset 0 1px 0 #fff !important;
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.97),
+    rgba(255, 248, 247, 0.95) 55%,
+    rgba(255, 236, 236, 0.96)
+  ) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.tcard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(115deg, transparent 52%, rgba(255, 255, 255, 0.38) 60%, transparent 66%),
+    radial-gradient(120% 70% at 100% 100%, rgba(255, 205, 212, 0.35), transparent 60%);
+  opacity: 0.6;
+}
+
+.tcard:hover {
+  transform: translateY(-6px);
+}
+
+.tc-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    opacity 0.35s,
+    transform 0.35s;
+}
+
+.tc-body.out {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.tq {
+  font-family: var(--serif);
+  font-size: clamp(30px, 4.2cqw, 54px);
+  line-height: 0.7;
+  color: var(--coral);
+  height: 0.4em;
+  margin-bottom: 0.9cqw;
+  font-weight: 600;
+}
+
+.tc-q {
+  margin: 0;
+  font-size: clamp(12.5px, 1.28cqw, 16px);
+  line-height: 1.5;
+  color: #4a3f40;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-style: italic;
+  -webkit-line-clamp: 3;
+}
+
+.tc-who {
+  font-size: clamp(11.5px, 1.05cqw, 13.5px);
+  color: #6b5a5c;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.tc-who b {
+  display: block;
+  font-family: var(--sans);
+  font-size: max(13px, 1.3cqw);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.tstars {
+  display: flex;
+  flex: none;
+  color: #ef6e5e;
+  gap: 0.4cqw;
+}
+
+.tstars svg {
+  width: max(12px, 1.45cqw);
+  height: max(12px, 1.45cqw);
+  fill: currentColor;
+}

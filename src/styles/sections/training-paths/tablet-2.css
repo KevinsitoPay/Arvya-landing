@@ -1,0 +1,15 @@
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tp p {
+    font-size: 17px !important;
+  }
+
+  .tp-cta {
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  body .tp .tp-in {
+    padding-bottom: 120px !important;
+  }
+}

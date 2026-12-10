@@ -1,0 +1,17 @@
+---
+import Icon from '../../ui/Icon.astro';
+import StepCard from './StepCard.astro';
+import { goals } from '../../../data/howItWorks';
+---
+
+<StepCard number="01" delay={2} index={0} depth={-6} title="Cuéntanos sobre ti" text="Definimos tus objetivos, tu tiempo y tu estilo de vida.">
+  <p class="st">¿Cuál es tu objetivo principal?</p>
+  <div class="opts" role="radiogroup" aria-label="Objetivo principal">
+    {goals.map((goal, i) => (
+      <button class="opt" type="button" role="radio" aria-checked={i === 0 ? 'true' : 'false'}>
+        <Icon name={goal.icon} />{goal.label}
+      </button>
+    ))}
+  </div>
+  <button class="gbtn" type="button">Siguiente <Icon name="arrow" stroke={2} style="width:13px;height:13px" /></button>
+</StepCard>

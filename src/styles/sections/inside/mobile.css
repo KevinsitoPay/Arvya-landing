@@ -1,0 +1,223 @@
+@media (max-width: 640px) {
+  .xb {
+    grid-template-columns: 1fr;
+    row-gap: 6px;
+    padding: 6px 10px 6px 14px;
+  }
+
+  .xb h3 br {
+    display: block;
+  }
+
+  .xnav {
+    justify-content: center;
+  }
+
+  .xnav button {
+    display: none;
+  }
+
+  .xph {
+    border-radius: 18px 46% 46% 18px/18px 50% 50% 18px;
+    width: 36% !important;
+  }
+
+  .xb p {
+    display: none;
+  }
+
+  .wxc .eyebrow.ln {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    white-space: nowrap;
+  }
+
+  .wxc h2 {
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 46px;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+
+  .wxc .body {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #2c2525;
+  }
+
+  .wxc {
+    padding: 44px 0 50px !important;
+  }
+
+  .xb h3 {
+    font-size: 21px !important;
+    font-weight: 600;
+  }
+
+  .xb svg {
+    width: 28px !important;
+    height: 28px !important;
+  }
+
+  #wxc-title {
+    font-size: 50px !important;
+  }
+
+  .wxc .xtrack {
+    display: flex !important;
+    grid-template-columns: none !important;
+    gap: 16px !important;
+    align-items: stretch;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin: 0 calc(-1 * var(--padx, 24px));
+    padding: 4px var(--padx, 24px) 30px;
+    scroll-padding-left: var(--padx, 24px);
+  }
+
+  .wxc .xtrack::-webkit-scrollbar {
+    display: none;
+  }
+
+  .wxc .xtrack > .xcard {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
+    box-sizing: border-box;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    text-align: left;
+    border-radius: 24px !important;
+    overflow: hidden;
+    color: #fff;
+    transform: none !important;
+  }
+
+  .wxc .xcard {
+    padding: 0 !important;
+    background: linear-gradient(
+      170deg,
+      rgba(255, 255, 255, 0.82),
+      rgba(255, 236, 232, 0.62) 55%,
+      rgba(255, 224, 219, 0.6)
+    ) !important;
+    border: 1px solid rgba(255, 255, 255, 0.95) !important;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow:
+      0 22px 34px -24px rgba(200, 90, 96, 0.6),
+      inset 0 1px 0 #fff !important;
+    color: var(--ink);
+  }
+
+  .wxc .xcard[data-i="1"] {
+    background: #7c3a40 !important;
+  }
+
+  .wxc .xcard[data-i="2"] {
+    background: #8d5f52 !important;
+  }
+
+  .wxc .xcard .xb {
+    order: 1;
+    flex: 1;
+    display: block !important;
+    padding: 24px 24px 6px !important;
+    margin: 0 !important;
+    background: none !important;
+  }
+
+  .wxc .xcard .xb svg {
+    display: none !important;
+  }
+
+  .wxc .xcard .xb h3 {
+    font-size: 26px !important;
+    line-height: 1.05;
+    margin: 0 !important;
+    color: #1f1b1b !important;
+  }
+
+  .wxc .xcard .xb h3 br {
+    display: block !important;
+  }
+
+  .wxc .xcard .xb h3::after {
+    content: "";
+    display: block;
+    width: 46px;
+    height: 2px;
+    margin: 14px 0;
+    background: var(--coral);
+  }
+
+  .wxc .xcard .xb p {
+    display: block !important;
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin: 0;
+    color: #3a3333 !important;
+  }
+
+  .wxc .xcard .xph {
+    order: 2;
+    width: 100% !important;
+    aspect-ratio: 500/380 !important;
+    border-radius: 0 !important;
+    flex: none;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 20%);
+    mask-image: linear-gradient(180deg, transparent, #000 20%);
+  }
+
+  .wxc .xcard .xph img {
+    transform: none !important;
+  }
+
+  .wxc .xnav {
+    display: none !important;
+  }
+
+  .wxc .xcta {
+    margin-top: 0 !important;
+  }
+
+  .wxc .xcard[data-i] {
+    background: linear-gradient(
+      170deg,
+      rgba(255, 255, 255, 0.82),
+      rgba(255, 236, 232, 0.62) 55%,
+      rgba(255, 224, 219, 0.6)
+    ) !important;
+    border: 1px solid rgba(255, 255, 255, 0.95) !important;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow:
+      0 22px 34px -24px rgba(200, 90, 96, 0.6),
+      inset 0 1px 0 #fff !important;
+    color: var(--ink);
+  }
+}
+
+@media (max-width: 360px) {
+  body .wxc h2 {
+    font-size: 36px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body .wxc .xcard,
+  body .wxc .xcard[data-i] {
+    border-radius: 30px !important;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.7),
+      rgba(255, 236, 232, 0.66) 55%,
+      rgba(253, 216, 213, 0.62)
+    ) !important;
+  }
+}

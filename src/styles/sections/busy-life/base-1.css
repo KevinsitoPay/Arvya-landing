@@ -1,0 +1,234 @@
+.busy {
+  position: relative;
+  padding: 90px 0 120px;
+  isolation: isolate;
+}
+
+.busy-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.busy h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(50px, 6.6vw, 100px);
+  line-height: 0.98;
+  margin: 0 0 28px;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.busy h2 .coral {
+  display: block;
+  color: var(--coral);
+  background: linear-gradient(100deg, var(--coral) 35%, #f3978c 50%, var(--coral) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 7s ease-in-out infinite;
+}
+
+.busy .eyebrow {
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.busy p.body {
+  font-size: clamp(15px, 1.3vw, 19px);
+  line-height: 1.55;
+  margin: 0 0 16px;
+  max-width: 560px;
+}
+
+.pills {
+  list-style: none;
+  margin: 30px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 600px;
+}
+
+.pills li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(250, 214, 206, 0.5));
+  backdrop-filter: blur(8px);
+  box-shadow:
+    0 12px 28px rgba(221, 90, 92, 0.14),
+    inset 0 1px 0 #fff;
+  text-align: center;
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  gap: 12px;
+  padding: 24px 10px 20px;
+}
+
+.pills li:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 22px 38px rgba(221, 90, 92, 0.26),
+    inset 0 1px 0 #fff;
+}
+
+.pills svg {
+  width: 38px;
+  height: 38px;
+  color: var(--coral);
+  transition: transform 0.4s var(--ease);
+}
+
+.pills li:hover svg {
+  transform: scale(1.14) rotate(-5deg);
+}
+
+.phone-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.phone {
+  position: relative;
+  width: clamp(250px, 26vw, 320px);
+  aspect-ratio: 9/18.6;
+  border-radius: 46px;
+  padding: 9px;
+  background: linear-gradient(145deg, #d9cfcf, #6d6262 45%, #c8bcbc);
+  box-shadow:
+    0 40px 80px rgba(110, 60, 70, 0.32),
+    0 0 0 1.5px rgba(255, 255, 255, 0.5) inset;
+  animation: float 6s ease-in-out infinite;
+}
+
+.screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 38px;
+  overflow: hidden;
+  background: linear-gradient(170deg, #fff4f0, #fbdcd7);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 0;
+}
+
+.island {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 34%;
+  height: 22px;
+  border-radius: 14px;
+  background: #1d1818;
+}
+
+.app-logo {
+  margin-top: 30px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 20px;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+
+.hey {
+  margin: 20px 0 2px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.hey em {
+  color: var(--coral);
+  font-style: italic;
+}
+
+.sub {
+  margin: 0 0 14px;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.wk {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 8px 18px rgba(221, 90, 92, 0.16);
+  font: inherit;
+  font-size: 11px;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    transform 0.25s var(--ease),
+    box-shadow 0.25s;
+}
+
+.wk:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(221, 90, 92, 0.26);
+}
+
+.wk svg {
+  width: 18px;
+  height: 18px;
+  color: var(--coral);
+  flex: none;
+}
+
+.wk b {
+  color: var(--coral);
+  font-weight: 500;
+  font-style: italic;
+  font-family: var(--serif);
+  font-size: 14px;
+}
+
+.wk .go {
+  margin-left: auto;
+}
+
+.mood {
+  margin: 18px 0 0;
+  text-align: center;
+}
+
+.mood h3 {
+  margin: 0 0 2px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.mood h3 em {
+  color: var(--coral);
+}

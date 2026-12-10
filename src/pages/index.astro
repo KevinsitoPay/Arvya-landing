@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import Divider from '../components/ui/Divider.astro';
+import Hero from '../components/sections/Hero.astro';
+import Challenge from '../components/sections/Challenge.astro';
+import BusyLife from '../components/sections/busy-life/BusyLife.astro';
+import HowItWorks from '../components/sections/how-it-works/HowItWorks.astro';
+import Inside from '../components/sections/Inside.astro';
+import Wellness from '../components/sections/wellness/Wellness.astro';
+import Testimonials from '../components/sections/Testimonials.astro';
+import TrainingPaths from '../components/sections/TrainingPaths.astro';
+import About from '../components/sections/About.astro';
+import Join from '../components/sections/Join.astro';
+import Faq from '../components/sections/Faq.astro';
+---
+
+<BaseLayout title="Arvya — Holistic Fitness Coaching by Sofía Aldrete">
+  <Header />
+
+  <!-- Cambia el orden de las secciones aquí -->
+  <main>
+    <Hero />
+    <Divider id="dg1" depth={10} />
+    <Challenge />
+    <Divider id="dg2" depth={-10} />
+    <BusyLife />
+    <Divider variant="cream" id="dg3" />
+    <HowItWorks />
+    <Divider variant="solid" />
+    <Inside />
+    <Wellness />
+    <Divider id="dg6" depth={10} />
+    <Testimonials />
+    <TrainingPaths />
+    <About />
+    <Join />
+    <Divider id="dg8" depth={10} />
+    <Faq />
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  import '../scripts/reveal';
+  import '../scripts/parallax';
+</script>

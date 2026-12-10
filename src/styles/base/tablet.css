@@ -1,0 +1,7 @@
+@media (max-width: 1024px) {
+  :root {
+    --padx: 48px;
+    --sec: 64px;
+    --hg: 20px;
+  }
+}

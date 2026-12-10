@@ -1,0 +1,27 @@
+---
+import Leaves from './Leaves.astro';
+import StepGoals from './StepGoals.astro';
+import StepPlan from './StepPlan.astro';
+import StepProgress from './StepProgress.astro';
+---
+
+<section class="steps" id="como-funciona" aria-labelledby="steps-title">
+  <div class="sun" aria-hidden="true"></div>
+  <Leaves />
+  <div class="steps-in" data-reveal>
+    <div class="steps-head">
+      <p class="eyebrow reveal" style="--d:0">Cómo funciona</p>
+      <h2 id="steps-title" class="reveal" style="--d:1">Tu bienestar, paso a paso.</h2>
+      <p class="sub2 reveal" style="--d:2">De tus objetivos a resultados reales, en tres simples pasos.</p>
+    </div>
+    <div class="cols">
+      <StepGoals />
+      <StepPlan />
+      <StepProgress />
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../../../scripts/how-it-works';
+</script>

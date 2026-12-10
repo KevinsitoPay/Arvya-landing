@@ -1,0 +1,25 @@
+---
+/** Velo de seda al pie de una foto. */
+interface Props {
+  id: string;
+  color: string;
+}
+
+const { id, color } = Astro.props;
+const wave1 = 'M0 78C110 36 250 44 350 74S520 112 600 66';
+const wave2 = 'M0 94C140 58 290 64 410 90S560 116 600 96';
+---
+
+<svg class="silk" viewBox="0 0 600 140" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color={color} stop-opacity="0" />
+      <stop offset=".45" stop-color={color} stop-opacity=".78" />
+      <stop offset="1" stop-color={color} />
+    </linearGradient>
+  </defs>
+  <path d={`${wave1}V140H0Z`} fill={`url(#${id})`} />
+  <path d={`${wave2}V140H0Z`} fill={color} opacity=".55" />
+  <path d={wave1} fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.4" vector-effect="non-scaling-stroke" />
+  <path d={wave2} fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1" vector-effect="non-scaling-stroke" />
+</svg>

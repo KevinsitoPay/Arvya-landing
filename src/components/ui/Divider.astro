@@ -1,0 +1,46 @@
+---
+/** Separador ondulado entre secciones. */
+interface Props {
+  variant?: 'pink' | 'cream' | 'solid';
+  /** Id único del degradado (no aplica a "solid"). */
+  id?: string;
+  depth?: number;
+}
+
+const { variant = 'pink', id, depth } = Astro.props;
+const color = variant === 'cream' ? '#f4ede2' : '#f0aaaf';
+const stops =
+  variant === 'cream'
+    ? [{ at: '0', opacity: '0' }, { at: '.55', opacity: '.85' }, { at: '1', opacity: '1' }]
+    : [{ at: '0', opacity: '0' }, { at: '.4', opacity: '.3' }, { at: '1', opacity: '0' }];
+---
+
+<div class="divider" aria-hidden="true">
+  <svg data-depth={depth} viewBox="0 0 1440 240" preserveAspectRatio="none">
+    {variant === 'solid' ? (
+      <>
+        <path d="M0 0H1440V80C1180 190 1000 140 720 105S240 30 0 110Z" fill="#efe5d5" />
+        <path d="M0 110C240 30 460 40 720 105S1180 190 1440 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="2" />
+        <path d="M0 150C300 70 560 80 820 140S1250 210 1440 120" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" />
+      </>
+    ) : (
+      <>
+        <defs>
+          <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
+            {stops.map((s) => <stop offset={s.at} stop-color={color} stop-opacity={s.opacity} />)}
+          </linearGradient>
+        </defs>
+        <path d="M0 110C240 30 460 40 720 105S1180 190 1440 80V240H0Z" fill={`url(#${id})`} />
+        <path
+          d="M0 150C300 70 560 80 820 140S1250 210 1440 120"
+          fill="none"
+          stroke={variant === 'cream' ? 'rgba(255,255,255,.85)' : 'rgba(255,255,255,.8)'}
+          stroke-width="2"
+        />
+        {variant === 'pink' && (
+          <path d="M0 175C320 110 600 120 860 170S1260 225 1440 160" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" />
+        )}
+      </>
+    )}
+  </svg>
+</div>

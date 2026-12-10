@@ -1,0 +1,218 @@
+.cta-coral.soft {
+  background: linear-gradient(145deg, #fff8f5, #fcd6cc);
+  color: var(--coral);
+  border-color: #fff;
+  box-shadow:
+    0 16px 30px -14px rgba(221, 90, 92, 0.55),
+    inset 0 1px 0 #fff;
+}
+
+.wxc {
+  position: relative;
+  padding: 90px 0 110px;
+  isolation: isolate;
+}
+
+.wxc-in {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.wxc h2 {
+  font-family: var(--serif);
+  font-size: clamp(46px, 5.4vw, 84px);
+  line-height: 0.98;
+  margin: 0 0 22px;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+  color: #1f1b1b;
+}
+
+.wxc h2 em {
+  font-style: italic;
+  color: var(--coral);
+}
+
+.wxc .body {
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.55;
+  max-width: 640px;
+  margin: 0;
+  color: #2c2626;
+}
+
+.xtrack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 30px);
+}
+
+.xcard {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.5s var(--ease);
+  border-radius: 999px 999px 30px 30px;
+  background: linear-gradient(180deg, rgba(255, 246, 244, 0.95), rgba(255, 236, 232, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 30px 50px -30px rgba(200, 90, 96, 0.55),
+    inset 0 1px 0 #fff;
+}
+
+.xcard.on {
+  transform: translateY(-8px);
+  box-shadow: 0 36px 60px -30px rgba(221, 90, 92, 0.7);
+}
+
+.xph {
+  overflow: hidden;
+  aspect-ratio: 500/400;
+}
+
+.xph img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s var(--ease);
+}
+
+.xcard.on .xph img {
+  transform: scale(1.05);
+}
+
+.xb {
+  position: relative;
+  padding: 26px clamp(18px, 2.2vw, 30px) 30px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  flex: 1;
+  margin-top: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, rgba(255, 246, 244, 0.95), rgba(255, 236, 232, 0.9));
+  overflow: visible;
+  padding-top: 16px;
+}
+
+.xb svg {
+  width: 32px;
+  height: 32px;
+  color: var(--coral);
+}
+
+.xb h3 {
+  font-family: var(--serif);
+  font-size: clamp(23px, 2.2vw, 32px);
+  line-height: 1.05;
+  margin: 10px 0 12px;
+  font-weight: 600;
+  color: #1f1b1b;
+}
+
+.xb p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #3a3333;
+}
+
+.xnav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.xnav button {
+  border-radius: 50%;
+  border: 1px solid #fff;
+  color: var(--coral);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition:
+    transform 0.3s var(--ease),
+    background 0.3s,
+    color 0.3s;
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 226, 220, 0.7);
+  border-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 18px -10px rgba(221, 90, 92, 0.5);
+}
+
+.xnav button:hover {
+  transform: scale(1.08);
+  background: var(--coral);
+  color: #fff;
+}
+
+.xnav svg {
+  width: 20px;
+  height: 20px;
+}
+
+.xcta {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.wxc .eyebrow.ln {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--coral);
+}
+
+.wxc .eyebrow.ln:before,
+.wxc .eyebrow.ln:after {
+  background: var(--coral-soft);
+}
+
+.xb:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 30px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 30' preserveAspectRatio='none'%3E%3Cpath d='M0 14C60 -2 110 30 170 22S260 2 300 10V30H0Z' fill='%23fff6f4' fill-opacity='.95'/%3E%3C/svg%3E")
+    center/100% 100% no-repeat;
+  pointer-events: none;
+}
+
+body .wxc {
+  padding-top: var(--sec) !important;
+  padding-bottom: var(--sec) !important;
+}
+
+body .wxc-in > .eyebrow {
+  margin-bottom: var(--eg) !important;
+}
+
+body .wxc h2 {
+  margin-bottom: var(--hg) !important;
+}
+
+body .wxc .xcard {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 238, 235, 0.62) 55%,
+    rgba(253, 214, 211, 0.6) 100%
+  );
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  backdrop-filter: blur(18px) saturate(1.25);
+  box-shadow:
+    0 30px 48px -28px rgba(221, 90, 92, 0.5),
+    0 0 26px -8px rgba(255, 255, 255, 0.9),
+    inset 0 0 22px rgba(255, 255, 255, 0.55),
+    inset 0 -18px 34px -20px rgba(236, 128, 128, 0.35);
+}

@@ -1,0 +1,66 @@
+@media (max-width: 1024px) {
+  .busy-in {
+    grid-template-columns: 1fr;
+    padding: 0 22px;
+    gap: 30px;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .pills {
+    gap: 10px;
+  }
+
+  .phone {
+    width: min(300px, 78vw);
+  }
+
+  .btxt {
+    display: contents;
+  }
+
+  .busy-in .phone-wrap {
+    order: 1;
+  }
+
+  .busy-in .pills {
+    order: 2;
+    max-width: none;
+    margin: 0;
+  }
+
+  .busy-in .eyebrow,
+  .busy-in h2,
+  .busy-in p {
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .pills li {
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+
+  #busy-title {
+    font-size: clamp(60px, 9vw, 86px) !important;
+    line-height: 0.98 !important;
+  }
+
+  .bsub {
+    font-size: 21px !important;
+  }
+
+  .busy .busy-in {
+    row-gap: 0 !important;
+  }
+
+  .busy .phone-wrap {
+    margin-top: 40px !important;
+  }
+}

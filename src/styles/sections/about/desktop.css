@@ -1,0 +1,8 @@
+@media (min-width: 1025px) {
+  #meet-title {
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 0.98;
+    font-size: clamp(54px, 5.9vw, 85px) !important;
+  }
+}

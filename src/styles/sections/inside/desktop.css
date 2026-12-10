@@ -1,0 +1,64 @@
+@media (min-width: 1025px) {
+  #wxc-title {
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 0.98;
+    font-size: clamp(66px, 7vw, 104px) !important;
+  }
+
+  body .wxc .xtrack {
+    container-type: inline-size;
+    --xgap: clamp(16px, 2.2vw, 30px);
+    gap: var(--xgap);
+  }
+
+  body .wxc .xcard {
+    --arch: calc((100cqw - 2 * var(--xgap)) / 6 * 0.92);
+    border-radius: 50% 50% 34px 34px / var(--arch) var(--arch) 34px 34px;
+  }
+
+  body .wxc .xcard .xph {
+    position: relative;
+    aspect-ratio: 500/420;
+    border-radius: 0;
+  }
+
+  body .wxc .xcard .xph img {
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V91C89 99 76 101 61 94C43 86 20 83 0 90Z'/%3E%3C/svg%3E")
+      center/100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V91C89 99 76 101 61 94C43 86 20 83 0 90Z'/%3E%3C/svg%3E")
+      center/100% 100% no-repeat;
+  }
+
+  body .wxc .xcard .xph::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 90C20 83 43 86 61 94C76 101 89 99 100 91' fill='none' stroke='%23fff' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")
+      center/100% 100% no-repeat;
+    filter: drop-shadow(0 2px 6px rgba(255, 255, 255, 0.9));
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  body .wxc .xcard.on .xph img {
+    transform: none;
+  }
+
+  body .wxc .xcard .xb {
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    margin: 0;
+    padding: 6px clamp(20px, 2.2vw, 32px) 30px;
+  }
+
+  body .wxc .xcard .xb::before {
+    display: none;
+  }
+
+  body .wxc .xcard .xb svg {
+    width: 38px;
+    height: 38px;
+  }
+}

@@ -1,0 +1,230 @@
+@media (max-width: 1024px) {
+  .tp-t {
+    white-space: nowrap;
+  }
+
+  .tp-t i {
+    display: inline;
+    margin-left: 6px;
+  }
+
+  .tp-in {
+    padding: 70px 20px 40px;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .tp-stage {
+    aspect-ratio: auto;
+    flex-direction: column;
+    padding-bottom: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 22px 12px;
+    position: relative;
+  }
+
+  .tp-label {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    font-size: 11px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .tp-list {
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    overflow-x: auto;
+    scrollbar-width: none;
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: none;
+    gap: 12px;
+    overflow: visible;
+    padding: 0;
+    position: relative;
+    z-index: 4;
+  }
+
+  .tp-txt {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    grid-column: 1;
+    grid-row: 2;
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .tp-feat {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 0;
+    grid-column: 1/-1;
+    display: flex;
+  }
+
+  .tp-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tp-item {
+    flex: none;
+    gap: 10px;
+    padding: 6px 14px 6px 6px;
+    border-color: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.55);
+    width: 100%;
+  }
+
+  .tp-item[aria-selected="true"] {
+    margin-right: 0;
+  }
+
+  .tp-th {
+    width: 46px;
+    height: 46px;
+  }
+
+  .tp-n {
+    font-size: 11px;
+    width: auto;
+  }
+
+  .tp-ar {
+    width: 24px;
+    height: 24px;
+  }
+
+  .tp-count {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+
+  .tp-txt h2 {
+    margin-bottom: 12px;
+    white-space: normal;
+    font-size: clamp(40px, 6vw, 56px);
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .tp-tag {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+
+  .tp-rule {
+    margin-bottom: 14px;
+    width: 30px;
+  }
+
+  .tp-txt p {
+    font-size: 15px;
+    margin-bottom: 20px;
+    max-width: none;
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .tp-cta {
+    font-size: 12px;
+    padding: 14px 30px;
+    gap: 10px;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start !important;
+  }
+
+  .tp-cta svg {
+    width: 16px;
+  }
+
+  .tp-feat li {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .tp-feat svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .tp-line {
+    display: none;
+  }
+
+  .tp-photo {
+    left: auto;
+    opacity: 1;
+    position: relative;
+    grid-column: 2;
+    grid-row: 1/3;
+    width: auto;
+    height: auto;
+    min-height: 560px;
+    margin: -50px -28px -60px 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    right: auto !important;
+    margin-right: 0 !important;
+  }
+
+  .tp-feat li:nth-child(3):before {
+    display: block;
+  }
+
+  .tp-photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 0;
+  }
+
+  .tp-list > li {
+    display: flex;
+  }
+
+  .tp {
+    --fade: 190px;
+    --ch: 34%;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  #tp-title {
+    font-size: clamp(52px, 7.4vw, 70px) !important;
+    max-width: none !important;
+    width: auto !important;
+  }
+
+  .tp-label {
+    font-size: 13px !important;
+  }
+}

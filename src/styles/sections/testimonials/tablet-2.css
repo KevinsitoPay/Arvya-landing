@@ -1,0 +1,11 @@
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tst-photo img {
+    aspect-ratio: 2876/1768;
+    height: auto !important;
+  }
+
+  body .tst-photo {
+    -webkit-mask-image: linear-gradient(180deg, #000 49%, transparent 54.5%) !important;
+    mask-image: linear-gradient(180deg, #000 49%, transparent 54.5%) !important;
+  }
+}

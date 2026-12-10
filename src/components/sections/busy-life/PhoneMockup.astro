@@ -1,0 +1,44 @@
+---
+import Icon from '../../ui/Icon.astro';
+import MoodStars from '../../ui/MoodStars.astro';
+
+const tabs = [
+  { icon: 'home', label: 'Inicio' },
+  { icon: 'bars', label: 'Progreso', sharp: true },
+  { icon: 'sprout', label: 'Mind' },
+  { icon: 'user', label: 'Yo', sharp: true },
+] as const;
+---
+
+<div class="phone-wrap reveal" style="--d:2" data-depth="-10">
+  <div class="phone" role="img" aria-label="Vista previa de la app Arvya">
+    <div class="screen" role="group" aria-label="Pantalla de inicio de la app">
+      <span class="island"></span>
+      <div class="app-logo"><img src="/assets/brand/wordmark.svg" alt="Arvya" width="372" height="74" /></div>
+      <p class="hey">Hey, <em>Karen</em></p>
+      <p class="sub">Tu rutina de hoy</p>
+      <button class="wk" type="button">
+        <Icon name="weights" />
+        <span><b>workout</b> del día de hoy</span>
+        <Icon name="arrow" class="go" stroke={2} />
+      </button>
+      <div class="mood">
+        <h3><em>Mood</em> Check-in</h3>
+        <p>Tómate 10 segundos para saber cómo estás</p>
+        <MoodStars rowClass="stars" buttonClass="star" />
+        <p class="thanks" id="thanks" aria-live="polite"></p>
+      </div>
+      <nav class="tabs" aria-label="Navegación de la app">
+        {tabs.map((tab, i) => (
+          <button class="tab" type="button" aria-current={i === 0 ? 'true' : 'false'}>
+            <Icon name={tab.icon} sharp={'sharp' in tab} />{tab.label}
+          </button>
+        ))}
+      </nav>
+    </div>
+  </div>
+</div>
+
+<script>
+  import '../../../scripts/phone-mockup';
+</script>

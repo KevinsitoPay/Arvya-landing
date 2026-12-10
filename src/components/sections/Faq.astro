@@ -1,0 +1,46 @@
+---
+import Icon from '../ui/Icon.astro';
+import FaqWave from '../decor/FaqWave.astro';
+import { faqs } from '../../data/faq';
+---
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="faq-in" data-reveal>
+    <div>
+      <div class="eyebrow reveal">A LITTLE CLARITY FOR YOUR JOURNEY.</div>
+      <h2 id="faq-title" class="reveal" style="--d:1">Frequently Asked<br /><em>Questions.</em></h2>
+      <p class="lead reveal" style="--d:2">
+        Sé parte de nuestro universo wellness y recibe antes que nadie novedades, próximos challenges, contenido exclusivo e inspiración para seguir construyendo tu mejor versión.
+      </p>
+      <div class="news reveal" style="--d:3">
+        <div class="mi"><Icon name="mail" stroke={1.6} /></div>
+        <form id="newsForm" novalidate>
+          <h3>Recibe novedades de ARVYA</h3>
+          <div class="nrow">
+            <input type="email" id="newsMail" placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" autocomplete="email" />
+            <button type="submit">Suscribirme</button>
+          </div>
+          <p class="nmsg" id="newsMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <div class="qa">
+      {faqs.map((faq, i) => (
+        <div class={i === 0 ? 'qi open reveal' : 'qi reveal'} style={`--d:${i}`}>
+          <button type="button" aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`qa${i}`} id={`qq${i}`}>
+            <span>{faq.question}{faq.extra && <><span class="qx">{faq.extra}</span>?</>}</span>
+            <span class="pm" aria-hidden="true"></span>
+          </button>
+          <div class="qa-p" id={`qa${i}`} role="region" aria-labelledby={`qq${i}`}>
+            <div><p>{faq.answer}</p></div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+  <FaqWave />
+</section>
+
+<script>
+  import '../../scripts/faq';
+</script>

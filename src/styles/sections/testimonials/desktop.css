@@ -1,0 +1,122 @@
+@media (min-width: 1025px) {
+  #tst-title {
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 0.98;
+    font-size: clamp(58px, 6.1vw, 90px) !important;
+  }
+
+  .tst-photo {
+    -webkit-mask-composite: source-over !important;
+    -webkit-mask-image: none !important;
+    left: 1.5% !important;
+    top: -1px !important;
+    width: 108.5% !important;
+    height: auto !important;
+    z-index: 0;
+    mask-image:
+      linear-gradient(90deg, #000 93%, transparent 99.5%), linear-gradient(180deg, #000 80%, transparent 92%) !important;
+    mask-composite: intersect !important;
+  }
+
+  .tcard {
+    top: 64% !important;
+    min-height: 300px;
+    justify-content: center !important;
+    padding: 30px 32px !important;
+    background: linear-gradient(155deg, #fff, #fff8f7 55%, #fff0f0) !important;
+  }
+
+  .tst p.body {
+    max-width: 40ch;
+  }
+
+  .tst-photo picture {
+    height: auto !important;
+  }
+
+  .tst-photo img {
+    aspect-ratio: 2876/1768;
+    height: auto !important;
+    object-fit: contain;
+    filter: none !important;
+  }
+
+  .tst {
+    overflow: hidden;
+  }
+
+  body .tcard {
+    top: 60.5% !important;
+    min-height: 258px !important;
+    box-sizing: border-box;
+    justify-content: flex-start !important;
+    padding: 24px 24px 22px !important;
+    border-radius: 22px !important;
+  }
+
+  body .tc-head {
+    gap: 16px;
+  }
+
+  body .tc-av {
+    width: 62px;
+    height: 62px;
+  }
+
+  body .tc-who b {
+    font-size: 16px;
+  }
+
+  body .tc-who span {
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    color: #5d5052;
+  }
+
+  body .tc-qw {
+    margin: 18px 0 16px;
+    gap: 10px;
+  }
+
+  body .tc-qw .tq {
+    font-size: 44px;
+    line-height: 0.9;
+  }
+
+  body .tc-q {
+    font-size: clamp(13.5px, 1.05vw, 15px);
+    line-height: 1.5;
+  }
+
+  body .tstars {
+    gap: 6px;
+    margin-top: auto;
+  }
+
+  body .tstars svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  body .tst-nav button {
+    top: calc(60.5% + 106px) !important;
+  }
+
+  body .tst-nav .dots {
+    top: calc(60.5% + 276px) !important;
+  }
+
+  body .tst-photo {
+    -webkit-mask-image:
+      linear-gradient(90deg, #000 93%, transparent 99.5%), linear-gradient(180deg, #000 53%, transparent 65%) !important;
+    mask-image:
+      linear-gradient(90deg, #000 93%, transparent 99.5%), linear-gradient(180deg, #000 53%, transparent 65%) !important;
+  }
+
+  body .tst-txt .body {
+    max-width: min(540px, 50vw) !important;
+    font-size: clamp(14.5px, 1.18vw, 17px) !important;
+    line-height: 1.5;
+  }
+}

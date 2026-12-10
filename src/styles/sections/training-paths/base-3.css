@@ -1,0 +1,23 @@
+.tp-photo .tp-im[data-i] {
+  left: -25% !important;
+  width: 150% !important;
+  height: 100% !important;
+  top: 0 !important;
+  bottom: auto !important;
+  object-fit: contain !important;
+  object-position: 50% 100% !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+.tp-photo .tp-im[data-i="4"] {
+  left: -4% !important;
+  width: 108% !important;
+  height: 92% !important;
+  top: 8% !important;
+}
+
+body .tp .tp-in {
+  padding-top: var(--sec) !important;
+  padding-bottom: 150px !important;
+}

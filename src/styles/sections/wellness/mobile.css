@@ -1,0 +1,176 @@
+@media (max-width: 640px) {
+  .wx-in {
+    grid-template-columns: 1fr;
+  }
+
+  .wx-in > div:first-child {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .woman {
+    grid-column: 1;
+    grid-row: auto;
+    height: 250px !important;
+    margin: 6px auto -40px !important;
+    width: 100% !important;
+    -webkit-mask-image: linear-gradient(#000 72%, transparent 98%);
+    mask-image: linear-gradient(#000 72%, transparent 98%);
+  }
+
+  .gcard {
+    display: none;
+  }
+
+  .wl {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .wl button {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-radius: 22px;
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.82), rgba(255, 236, 234, 0.55));
+    border: 1px solid #fff;
+    box-shadow:
+      0 14px 30px -22px rgba(200, 90, 96, 0.6),
+      inset 0 1px 0 #fff;
+    padding: 10px 16px !important;
+  }
+
+  .wl button > svg {
+    width: 18px;
+    height: 18px;
+    color: var(--coral);
+    margin-left: auto;
+  }
+
+  .wl-i {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    color: var(--coral);
+  }
+
+  .wl-i svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .wl-t b {
+    display: block;
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .wl-t span {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .ring {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: conic-gradient(var(--coral) 0 68%, rgba(221, 90, 92, 0.2) 0);
+    -webkit-mask: radial-gradient(circle, transparent 11px, #000 12px);
+    mask: radial-gradient(circle, transparent 11px, #000 12px);
+  }
+
+  .wx h2 {
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 46px;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+
+  .wx .body {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #2c2525;
+  }
+
+  .wx {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .wx .join {
+    width: auto !important;
+    display: inline-flex !important;
+    padding: 14px 22px !important;
+    font-size: 13px !important;
+    letter-spacing: 0.04em !important;
+    gap: 12px;
+  }
+
+  .wx .join svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .woman img {
+    height: auto !important;
+    width: auto !important;
+    max-width: none;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    height: 440px !important;
+    object-fit: contain;
+  }
+
+  .woman .silk {
+    display: none;
+  }
+
+  .wtabs {
+    box-sizing: border-box;
+    display: flex !important;
+    justify-content: space-between;
+    padding: 8px 6px !important;
+    margin-top: 12px !important;
+    overflow: hidden;
+    margin: 12px var(--padx) 0 !important;
+  }
+
+  .wtab {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 4px 0 !important;
+    font-size: 10px !important;
+  }
+
+  #wx-title {
+    font-size: 50px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  body .wx .join {
+    letter-spacing: 0.03em !important;
+    font-size: 11.5px !important;
+    padding-left: 18px !important;
+    padding-right: 16px !important;
+    gap: 8px;
+    white-space: nowrap;
+  }
+}

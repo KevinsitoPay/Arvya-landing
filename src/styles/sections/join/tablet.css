@@ -1,0 +1,102 @@
+@media (max-width: 1024px) {
+  .js-in {
+    grid-template-columns: 1fr;
+    padding: 0 28px;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .js-txt .cta-coral {
+    max-width: none;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start !important;
+  }
+
+  .js-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .jcard {
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    padding: 6px;
+  }
+
+  .jcard .ph {
+    width: min(30%, 190px);
+    flex: none;
+    margin: 0;
+    aspect-ratio: 1.25;
+  }
+
+  .jb {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 14px;
+    text-align: left;
+    align-items: center;
+    padding: 8px 14px;
+  }
+
+  .jb h3 {
+    margin: 0;
+  }
+
+  .jb p {
+    grid-column: 2;
+  }
+
+  .plus {
+    right: auto;
+    left: calc(min(15%, 95px) - 8px);
+    top: auto;
+    bottom: -24px;
+  }
+
+  .js-cards {
+    padding: 14px 14px 40px;
+  }
+
+  .js-txt,
+  .js-txt .eyebrow,
+  .js-txt h2,
+  .js-txt p:not(.js-pill) {
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .js-pill {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  #js-title {
+    font-size: clamp(54px, 8vw, 76px) !important;
+    line-height: 1 !important;
+    max-width: none !important;
+    width: auto !important;
+    white-space: nowrap;
+  }
+
+  #reto p:not(.body):not(.eyebrow):not(.js-pill) {
+    font-size: 14px !important;
+  }
+
+  #js-title em {
+    display: inline-block !important;
+  }
+
+  .js-in > *:first-child {
+    max-width: none !important;
+  }
+}

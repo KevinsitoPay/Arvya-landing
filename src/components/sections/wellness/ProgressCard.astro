@@ -1,0 +1,24 @@
+---
+import Icon from '../../ui/Icon.astro';
+
+const stats = [
+  { value: '4', label: 'workouts' },
+  { value: '3', label: 'nivel' },
+  { value: '12', label: 'días' },
+];
+const bars = [45, 70, 55, 85, 60, 95, 40];
+---
+
+<div class="gcard c-prog reveal" style="--d:4;--i:4" data-depth="8">
+  <div class="top"><Icon name="chevronLeft" stroke={2} /> <Icon name="share" stroke={2} /></div>
+  <h3>Mi progreso</h3>
+  <div class="donut">
+    <svg viewBox="0 0 80 80" aria-hidden="true">
+      <circle class="bg" cx="40" cy="40" r="36" />
+      <circle class="ring" cx="40" cy="40" r="36" />
+    </svg>
+    <div><b>68%</b><span>SEMANA</span></div>
+  </div>
+  <div class="stats3">{stats.map((s) => <div><b>{s.value}</b><span>{s.label}</span></div>)}</div>
+  <div class="mini" aria-hidden="true">{bars.map((h, i) => <i style={`--h:${h}%;--k:${i}`}></i>)}</div>
+</div>

@@ -1,0 +1,227 @@
+.faq {
+  position: relative;
+  padding: clamp(60px, 7vw, 100px) 0 clamp(80px, 9vw, 130px);
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.faq-in {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(30px, 5vw, 70px);
+  align-items: center;
+}
+
+.faq .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  margin: 0 0 20px;
+}
+
+.faq h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(38px, 4.9vw, 68px);
+  white-space: nowrap;
+  line-height: 0.95;
+  margin: 0 0 28px;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.faq h2 em {
+  font-style: italic;
+  color: var(--coral);
+  background: linear-gradient(100deg, var(--coral) 35%, #f3978c 50%, var(--coral) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s ease-in-out infinite;
+}
+
+.faq .lead {
+  font-size: clamp(15px, 1.4vw, 19px);
+  line-height: 1.55;
+  margin: 0 0 34px;
+  max-width: 400px;
+  font-weight: 500;
+}
+
+.news {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.65), rgba(255, 230, 232, 0.4));
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  padding: 18px 20px;
+  box-shadow: 0 20px 40px -24px rgba(200, 100, 110, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  max-width: 470px;
+}
+
+.news .mi {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 200, 206, 0.5);
+  color: var(--coral);
+}
+
+.news .mi svg {
+  width: 26px;
+  height: 26px;
+}
+
+.news form {
+  flex: 1;
+  min-width: 0;
+}
+
+.news h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(18px, 1.7vw, 22px);
+  margin: 0 0 8px;
+}
+
+.nrow {
+  display: flex;
+  gap: 8px;
+}
+
+.nrow input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 99px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--ink);
+  outline: none;
+  transition: box-shadow 0.3s;
+}
+
+.nrow input:focus {
+  box-shadow: 0 0 0 3px rgba(221, 90, 92, 0.3);
+}
+
+.nrow button {
+  flex: none;
+  border: 0;
+  border-radius: 99px;
+  background: var(--coral);
+  color: #fff;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition:
+    transform 0.3s var(--ease),
+    box-shadow 0.3s;
+}
+
+.nrow button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -8px rgba(221, 90, 92, 0.8);
+}
+
+.nmsg {
+  font-size: 12px;
+  margin: 8px 4px 0;
+  min-height: 1em;
+  color: #c9474d;
+}
+
+.qa {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.qi {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.7), rgba(255, 236, 236, 0.42));
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 30px;
+  box-shadow: 0 16px 34px -24px rgba(200, 100, 110, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.qi:hover {
+  box-shadow: 0 22px 40px -22px rgba(221, 90, 92, 0.5);
+}
+
+.qi button {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 30px;
+  cursor: pointer;
+  font-size: clamp(15px, 1.45vw, 19px);
+  color: #1f1a1a;
+  transition: color 0.3s;
+}
+
+.qi button:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: -2px;
+  border-radius: 30px;
+}
+
+.qi .pm {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  color: var(--coral);
+}
+
+.qi .pm:before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  top: 9px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.4s var(--ease);
+}
+
+.qi .pm:after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  top: 9px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.4s var(--ease);
+  transform: rotate(90deg);
+}
+
+.qi.open button {
+  color: var(--coral);
+  padding-bottom: 8px;
+}
+
+.qi.open .pm:after {
+  transform: rotate(0);
+}

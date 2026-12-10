@@ -1,0 +1,5 @@
+@media (max-width: 640px) {
+  .meet-txt .reveal > p:not(.lb) {
+    display: none;
+  }
+}

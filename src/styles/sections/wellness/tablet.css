@@ -1,0 +1,141 @@
+@media (max-width: 1024px) {
+  .wx-in {
+    padding: 0 22px;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 16px;
+    align-items: start;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .stage {
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    display: contents;
+  }
+
+  .gcard {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: auto;
+  }
+
+  .c-rut {
+    grid-column: 1/-1;
+    display: none;
+  }
+
+  .wx-in > div:first-child {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  .woman {
+    grid-column: 2;
+    grid-row: 1;
+    height: 420px;
+    justify-self: center;
+    position: relative;
+    left: auto;
+    bottom: auto;
+    translate: none;
+  }
+
+  .c-glu {
+    grid-column: 1 !important;
+    grid-row: 2;
+  }
+
+  .c-med {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .c-mood {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .c-prog {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .wtabs {
+    display: flex;
+    grid-column: 1/-1;
+    justify-content: space-around;
+    padding: 12px 10px;
+    border-radius: 30px;
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.78), rgba(255, 236, 234, 0.5));
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow:
+      0 18px 40px -24px rgba(200, 90, 96, 0.5),
+      inset 0 1px 0 #fff;
+    margin-top: 6px;
+    margin-left: var(--padx) !important;
+    margin-right: var(--padx) !important;
+    width: auto !important;
+  }
+
+  .wtab {
+    all: unset;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--ink);
+    padding: 4px 10px;
+    border-radius: 14px;
+  }
+
+  .wtab svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .wtab[aria-current="true"] {
+    color: var(--coral);
+  }
+
+  .wtab:focus-visible {
+    outline: 2px solid var(--coral);
+  }
+
+  .wx-in h2 {
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .wx .join {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  #wx-title {
+    font-size: clamp(54px, 8vw, 76px) !important;
+    line-height: 1 !important;
+    max-width: none !important;
+    width: auto !important;
+  }
+}
+
+@media (max-width: 1180px) {
+  body .wx .join {
+    letter-spacing: 0.08em !important;
+    font-size: 13px !important;
+  }
+}

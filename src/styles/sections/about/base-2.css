@@ -1,0 +1,148 @@
+.meet-foot {
+  grid-area: foot;
+}
+
+.meet-txt p.lb {
+  font-weight: 700;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.meet-txt p.hl {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.65), rgba(255, 222, 216, 0.45));
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+  padding: 16px 22px;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.meet-txt p.hl b {
+  color: var(--coral);
+  font-weight: 800;
+}
+
+.meet-txt p.hl strong {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.yrs {
+  position: absolute;
+  left: -7%;
+  top: 12%;
+  z-index: 3;
+  width: 35%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.96), rgba(255, 236, 236, 0.85));
+  border: 1px solid #fff;
+  box-shadow:
+    0 22px 40px -20px rgba(200, 90, 96, 0.6),
+    inset 0 1px 0 #fff;
+  animation: bobb 8s ease-in-out infinite;
+}
+
+.yrs svg {
+  width: 28px;
+  height: 28px;
+  color: var(--coral);
+}
+
+.yrs b {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(26px, 2.8vw, 40px);
+  line-height: 1;
+  color: var(--coral);
+}
+
+.yrs small {
+  font-size: clamp(8.5px, 0.75vw, 10.5px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.stats {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+}
+
+.stats li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 0 clamp(14px, 2vw, 28px);
+}
+
+.stats li:first-child {
+  padding-left: 0;
+}
+
+.stats li + li {
+  border-left: 1px solid rgba(221, 90, 92, 0.25);
+}
+
+.stats svg {
+  width: 26px;
+  height: 26px;
+  color: var(--coral);
+  flex: none;
+  margin-top: 4px;
+}
+
+.stats b {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(28px, 2.6vw, 40px);
+  line-height: 1;
+  color: var(--coral);
+}
+
+.stats small {
+  display: block;
+  margin-top: 6px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.meet-foot .sign {
+  margin-top: 26px;
+}
+
+/* "~" y no "+": Astro puede poner un <script> entre ambas secciones. */
+.tp ~ .meet {
+  margin-top: calc(var(--fade, 0px) * -0.35);
+}
+
+body .meet {
+  padding-bottom: var(--sec) !important;
+  padding-top: 110px !important;
+}
+
+body .meet-txt .eyebrow {
+  margin-bottom: var(--eg) !important;
+}
+
+body .meet h2 {
+  margin-bottom: var(--hg) !important;
+}

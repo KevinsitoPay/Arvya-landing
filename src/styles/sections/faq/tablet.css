@@ -1,0 +1,106 @@
+@media (max-width: 1024px) {
+  .nrow {
+    flex-wrap: wrap;
+  }
+
+  .nrow input {
+    flex-basis: 100%;
+    min-height: 44px;
+  }
+
+  .nrow button {
+    min-height: 44px;
+    flex: 1;
+  }
+
+  .faq-in {
+    padding: 0 22px;
+    grid-template-columns: 1fr;
+    gap: 34px;
+    display: flex;
+    flex-direction: column;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .faq h2 {
+    white-space: normal;
+  }
+
+  .qi button {
+    padding: 18px 22px;
+  }
+
+  .qa-p p {
+    padding: 0 22px 20px;
+  }
+
+  .news {
+    flex-wrap: wrap;
+  }
+
+  .faq-in > div:first-child {
+    display: contents;
+  }
+
+  .faq-in .qa {
+    order: 4;
+  }
+
+  .faq-in .news {
+    order: 5;
+    margin-top: 22px;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+  }
+
+  .faq-in .eyebrow,
+  .faq-in h2,
+  .faq-in .lead {
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .faq-in .eyebrow:before {
+    display: none !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  #faq-title {
+    font-size: clamp(54px, 8vw, 76px) !important;
+    line-height: 1 !important;
+    max-width: none !important;
+    width: auto !important;
+  }
+
+  .faq .lead {
+    font-size: 18px !important;
+    line-height: 1.55 !important;
+    max-width: 58ch;
+  }
+
+  #faq p:not(.lead):not(.nmsg) {
+    font-size: 15px !important;
+  }
+
+  #faq button {
+    font-size: 16px !important;
+  }
+
+  .faq .faq-in {
+    row-gap: 0 !important;
+    gap: 0 !important;
+  }
+
+  .faq .qa {
+    margin-top: 32px !important;
+  }
+}

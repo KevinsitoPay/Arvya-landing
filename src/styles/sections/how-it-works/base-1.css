@@ -1,0 +1,241 @@
+.steps {
+  overflow-x: clip;
+  --green: #1f3a2e;
+  --cream: #f4ede2;
+  position: relative;
+  padding: 40px 0 160px;
+  isolation: isolate;
+  background: linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 119px,
+    var(--cream) 120px,
+    #efe5d5 calc(100% - 121px),
+    transparent calc(100% - 120px)
+  );
+  color: var(--green);
+}
+
+.veg {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  transform-origin: var(--o, 50% 100%);
+  animation: sway 10s ease-in-out infinite;
+}
+
+.veg svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.veg.lb {
+  animation-delay: -3s;
+}
+
+.veg.tr {
+  animation-delay: -5s;
+}
+
+.veg.rb {
+  animation-delay: -7s;
+}
+
+.veg.lm {
+  animation-delay: -2s;
+}
+
+.veg.rm {
+  animation-delay: -6s;
+}
+
+.sun {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 45% 40% at 72% 18%, rgba(255, 236, 190, 0.55), transparent 70%),
+    radial-gradient(ellipse 35% 30% at 20% 55%, rgba(255, 240, 205, 0.4), transparent 70%);
+}
+
+.steps-in {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.steps-head {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.steps-head .eyebrow {
+  color: #5b6d62;
+  margin-bottom: 14px;
+}
+
+.steps-head h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(40px, 5.2vw, 76px);
+  line-height: 1.05;
+  margin: 0 0 14px;
+  color: var(--green);
+  letter-spacing: -0.01em;
+}
+
+.steps-head p.sub2 {
+  margin: 0;
+  font-size: clamp(14px, 1.2vw, 17px);
+  color: #4f6055;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  align-items: start;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.num {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #6d7f73;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  margin-bottom: 22px;
+  background: rgba(255, 255, 255, 0.35);
+  transition:
+    background 0.3s,
+    color 0.3s,
+    transform 0.35s var(--ease);
+}
+
+.col:hover .num {
+  background: var(--green);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.sphone {
+  width: min(100%, 236px);
+  aspect-ratio: 9/16.6;
+  border-radius: 34px;
+  padding: 7px;
+  background: linear-gradient(145deg, #3a3633, #12100f);
+  box-shadow:
+    0 34px 60px rgba(40, 50, 35, 0.28),
+    0 0 0 1px rgba(255, 255, 255, 0.18) inset;
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.5s;
+  animation: float 7s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * -1.6s);
+}
+
+.col:hover .sphone {
+  transform: translateY(-10px) rotate(-1.2deg);
+  box-shadow:
+    0 46px 70px rgba(40, 50, 35, 0.34),
+    0 0 0 1px rgba(255, 255, 255, 0.18) inset;
+}
+
+.sscreen {
+  position: relative;
+  height: 100%;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #fbf8f1;
+  padding: 34px 13px 14px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-size: 11px;
+  color: var(--green);
+}
+
+.sscreen::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 34%;
+  height: 15px;
+  border-radius: 10px;
+  background: #14110f;
+}
+
+.stime {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  font-size: 8px;
+  font-weight: 600;
+}
+
+.st {
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  font-weight: 500;
+}
+
+.opts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: auto;
+}
+
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 36px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid #dcd8cc;
+  background: #f4f1e8;
+  font: inherit;
+  font-size: 10.5px;
+  color: var(--green);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.25s,
+    background 0.25s,
+    transform 0.25s var(--ease);
+}
+
+.opt:hover {
+  transform: translateX(3px);
+  border-color: #9db0a3;
+}
+
+.opt svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.opt[aria-checked="true"] {
+  border-color: var(--green);
+  background: #ece8da;
+  font-weight: 500;
+}

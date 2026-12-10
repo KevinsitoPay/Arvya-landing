@@ -1,0 +1,44 @@
+---
+import Icon from '../../ui/Icon.astro';
+import Silk from '../../ui/Silk.astro';
+import Waves from '../../ui/Waves.astro';
+import RoutineCard from './RoutineCard.astro';
+import WorkoutCard from './WorkoutCard.astro';
+import MoodCard from './MoodCard.astro';
+import MeditationCard from './MeditationCard.astro';
+import ShortcutList from './ShortcutList.astro';
+import ProgressCard from './ProgressCard.astro';
+import AppTabs from './AppTabs.astro';
+---
+
+<section class="wx" id="experiencia" aria-labelledby="wx-title">
+  <Waves />
+  <div class="wx-in" data-reveal>
+    <div>
+      <h2 id="wx-title" class="reveal" style="--d:1">The <em>Wellness</em><br />Experience</h2>
+      <p class="body reveal" style="--d:2">
+        Tu propio espacio de bienestar, diseñado para acompañarte dondequiera que estés. Accede a tus entrenamientos, explora contenido de bienestar y lleva el seguimiento de tu progreso, <b>todo desde una misma plataforma.</b>
+      </p>
+      <a class="join reveal" style="--d:3" href="#cuestionario">Personalizar mi experiencia <Icon name="arrow" stroke={2} width="22" height="22" /></a>
+    </div>
+
+    <div class="stage">
+      <div class="woman reveal" style="--d:2" data-depth="-3">
+        <img src="/assets/wellness-cut.webp?v=1" alt="Mujer entrenando con una mancuerna mientras revisa su app de bienestar" loading="lazy" />
+        <Silk id="sk3" color="#f8e1dd" />
+      </div>
+      <RoutineCard />
+      <WorkoutCard />
+      <MoodCard />
+      <MeditationCard />
+      <ShortcutList />
+      <ProgressCard />
+    </div>
+  </div>
+  <AppTabs />
+</section>
+
+<script>
+  import '../../../scripts/wellness';
+  import '../../../scripts/meditation';
+</script>

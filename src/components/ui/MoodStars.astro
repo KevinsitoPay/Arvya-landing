@@ -1,0 +1,25 @@
+---
+/** Las 5 estrellas del "Mood Check-in". */
+import { moods } from '../../data/moods';
+
+interface Props {
+  buttonClass: string;
+  rowClass: string;
+}
+
+const { buttonClass, rowClass } = Astro.props;
+const star = 'M12 3 14.5 8.4 20.4 9.1 16 13.100 17.200 19 12 16.100 6.800 19 8 13.100 3.600 9.100 9.500 8.400Z';
+---
+
+<div class={rowClass} role="radiogroup" aria-label="Cómo te sientes hoy">
+  {moods.map((mood) => (
+    <button class={buttonClass} type="button" role="radio" aria-checked="false" aria-label={mood.label}>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d={star} />
+        <circle class="f" cx="10" cy="11.500" r=".9" />
+        <circle class="f" cx="14" cy="11.500" r=".9" />
+        <path class="m" d={mood.mouth} />
+      </svg>
+    </button>
+  ))}
+</div>

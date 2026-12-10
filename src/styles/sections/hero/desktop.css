@@ -1,0 +1,32 @@
+@media (min-width: 1025px) {
+  .hero h1 {
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 0.98;
+    font-size: clamp(72px, 7.6vw, 112px) !important;
+  }
+
+  .photo::after {
+    left: 41%;
+    right: 10%;
+    bottom: 15%;
+    height: 6%;
+  }
+
+  .photo .silk {
+    height: 26% !important;
+    bottom: 12% !important;
+  }
+
+  .photo {
+    left: 6px;
+  }
+
+  .hero .perks {
+    max-width: clamp(330px, calc(21vw + 96px), 400px) !important;
+  }
+
+  .hero .perks li {
+    min-width: 0;
+  }
+}

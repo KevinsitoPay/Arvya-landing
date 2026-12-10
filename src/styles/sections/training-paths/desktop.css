@@ -1,0 +1,13 @@
+@media (min-width: 1025px) {
+  #tp-title {
+    font-weight: 600;
+    letter-spacing: -0.012em;
+    line-height: 0.98;
+    font-size: clamp(58px, 6.2vw, 90px) !important;
+  }
+
+  .tp-photo {
+    right: -1% !important;
+    width: 36% !important;
+  }
+}

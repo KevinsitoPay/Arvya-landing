@@ -1,0 +1,21 @@
+---
+import Icon from '../../ui/Icon.astro';
+
+const exercises = [
+  { icon: 'crosshair', name: 'Activación', meta: '4 min · movilidad' },
+  { icon: 'barbell', name: 'Fuerza principal', meta: '38 min · técnica' },
+  { icon: 'sprout', name: 'Cool down', meta: '6 min · respirar' },
+] as const;
+---
+
+<div class="gcard c-glu reveal" style="--d:3;--i:1" data-depth="-6">
+  <h3>Glúteos &amp; piernas</h3>
+  {exercises.map((ex) => (
+    <button class="wrow" type="button" aria-pressed="false">
+      <span class="ic"><Icon name={ex.icon} stroke={2} /></span>
+      <span class="t"><b>{ex.name}</b><i>{ex.meta}</i></span>
+      <span class="pl"><Icon name="playFill" stroke={2} /></span>
+    </button>
+  ))}
+  <button class="startw" id="startw" type="button"><span id="startl">Empezar workout</span><Icon name="arrow" stroke={2} /></button>
+</div>

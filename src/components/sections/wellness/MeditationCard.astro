@@ -1,0 +1,18 @@
+---
+import Icon from '../../ui/Icon.astro';
+---
+
+<div class="gcard c-med reveal" style="--d:3;--i:3" data-depth="-7">
+  <div class="top"><Icon name="chevronLeft" stroke={2} /> <Icon name="heart" stroke={2} /></div>
+  <h3>Respira y suelta</h3>
+  <p class="k">Meditación guiada</p>
+  <div class="bar-t"><i id="pbar"></i></div>
+  <div class="times"><span id="tnow">0:00</span><span>5:00</span></div>
+  <div class="ctrl">
+    <Icon name="skipBack" stroke={2} />
+    <button class="pp" id="pp" type="button" aria-label="Reproducir" aria-pressed="false">
+      <span id="ppi"><Icon name="playFill" stroke={2} /></span>
+    </button>
+    <Icon name="skipForward" stroke={2} />
+  </div>
+</div>

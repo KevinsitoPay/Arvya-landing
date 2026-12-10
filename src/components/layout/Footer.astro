@@ -1,0 +1,45 @@
+---
+import Icon from '../ui/Icon.astro';
+import Waves from '../ui/Waves.astro';
+import { footerColumns, socialLinks } from '../../data/navigation';
+---
+
+<footer class="foot" id="contacto">
+  <Waves />
+  <div class="ft-in">
+    <div class="ft-brand">
+      <img src="/assets/brand/wordmark.svg" alt="Arvya" width="372" height="74" />
+      <p class="ft-tag">Holistic Fitness Coaching<br />by Sofía Aldrete</p>
+      <i class="rule"></i>
+      <p class="ft-q">Entrenamiento, nutrición y autoconocimiento para un bienestar integral.</p>
+      <div class="ft-soc">
+        {socialLinks.map((social) => (
+          <a href={social.href} aria-label={social.label}><Icon name={social.icon} stroke={1.5} /></a>
+        ))}
+      </div>
+    </div>
+    <nav class="ft-cols" aria-label="Pie de página">
+      {footerColumns.map((column) => (
+        <details class="fcol" open>
+          <summary>{column.title}<Icon name="chevronDown" /></summary>
+          <ul>
+            {column.links.map((link) => <li><a href={link.href}>{link.label}</a></li>)}
+          </ul>
+        </details>
+      ))}
+    </nav>
+    <div class="ft-cta">
+      <p class="ft-h">¿Lista para <em>comenzar?</em></p>
+      <p>Da el primer paso hacia tu versión más fuerte y en equilibrio.</p>
+      <a class="cta-coral" href="#cuestionario">Llenar formulario <Icon name="arrow" /></a>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <span>© 2026 ARVYA. Todos los derechos reservados.</span>
+    <span><a href="#terminos">Términos y condiciones</a><i aria-hidden="true">|</i><a href="#privacidad">Políticas de privacidad</a></span>
+  </div>
+</footer>
+
+<script>
+  import '../../scripts/footer';
+</script>

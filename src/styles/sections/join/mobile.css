@@ -1,0 +1,140 @@
+@media (max-width: 640px) {
+  .jsec h2 {
+    white-space: normal;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 48px !important;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+
+  .js-txt {
+    display: contents;
+  }
+
+  .js-in {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .js-cards {
+    order: 4;
+    margin: 6px 0 30px !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .spots {
+    order: 5;
+    align-self: center;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+  }
+
+  .js-txt .cta-coral {
+    order: 6;
+    box-sizing: border-box;
+    justify-content: center;
+    margin-top: 16px;
+    width: 100% !important;
+    align-self: stretch !important;
+  }
+
+  .jsec .body {
+    margin-bottom: 22px;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #2c2525;
+  }
+
+  .js-pill {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    padding: 11px 20px;
+    line-height: 1.7;
+    text-align: center;
+    position: static !important;
+    transform: none !important;
+    margin: 16px 0 0 !important;
+    white-space: normal !important;
+    max-width: none !important;
+    width: 100%;
+    box-sizing: border-box;
+    align-self: stretch;
+  }
+
+  .jsec {
+    padding-top: 40px !important;
+  }
+
+  .jsec .eyebrow.ln {
+    justify-content: flex-start !important;
+    max-width: 220px;
+    text-align: left;
+    line-height: 1.5;
+  }
+
+  .jsec .eyebrow.ln:before {
+    display: none !important;
+  }
+
+  .js-grid {
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .jcard {
+    display: grid !important;
+    grid-template-columns: 40% 1fr;
+    align-items: center;
+    gap: 14px;
+    padding: 8px !important;
+  }
+
+  .jcard .ph {
+    width: auto !important;
+  }
+
+  .jb {
+    display: block !important;
+    text-align: left;
+  }
+
+  .jb svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    margin: 0 0 4px;
+  }
+
+  .jb h3 {
+    font-size: 21px !important;
+    line-height: 1.1;
+    margin: 0 0 4px !important;
+    font-weight: 600;
+  }
+
+  .jb p {
+    font-size: 12.5px !important;
+    line-height: 1.35;
+    margin: 0;
+  }
+
+  .jsec .eyebrow.ln:after {
+    flex: 0 0 28px !important;
+    width: 28px !important;
+  }
+
+  #js-title {
+    font-size: 52px !important;
+  }
+}

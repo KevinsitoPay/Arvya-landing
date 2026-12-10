@@ -1,0 +1,29 @@
+---
+import Icon from '../../ui/Icon.astro';
+import Waves from '../../ui/Waves.astro';
+import PhoneMockup from './PhoneMockup.astro';
+
+const pills = [
+  { icon: 'sliders', label: 'A tu medida' },
+  { icon: 'layers', label: 'Flexible' },
+  { icon: 'lotus', label: 'Bienestar integral' },
+] as const;
+---
+
+<section class="busy" id="app" aria-labelledby="busy-title">
+  <Waves />
+  <div class="busy-in" data-reveal>
+    <div class="btxt">
+      <p class="eyebrow reveal" style="--d:0">We get it, girl.</p>
+      <h2 id="busy-title" class="reveal" style="--d:1">Busy Life,<span class="coral">Big Goals.</span></h2>
+      <p class="bsub reveal" style="--d:2">Tu vida no tiene que detenerse para empezar a cuidarte.</p>
+      <p class="body reveal" style="--d:2">Integra el entrenamiento, el bienestar y el amor propio a tu rutina, sin tener que poner tu vida en pausa.</p>
+      <p class="body strong reveal" style="--d:3">Una experiencia que se adapta a tus objetivos, tu ritmo y tu estilo de vida.</p>
+      <ul class="pills reveal" style="--d:4">
+        {pills.map((p) => <li><Icon name={p.icon} stroke={1.5} /><span>{p.label}</span></li>)}
+      </ul>
+    </div>
+
+    <PhoneMockup />
+  </div>
+</section>

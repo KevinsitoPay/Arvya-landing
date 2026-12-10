@@ -1,0 +1,66 @@
+---
+import Icon from '../ui/Icon.astro';
+import { trainingPaths, defaultPath } from '../../data/trainingPaths';
+
+const features = [
+  { icon: 'pathDumbbell', lines: ['Técnica', 'y ejecución'] },
+  { icon: 'pathLevels', lines: ['Progresión', 'por niveles'] },
+  { icon: 'pathVideo', lines: ['Videos', 'explicativos'] },
+  { icon: 'pathStar', lines: ['Resultados reales'] },
+] as const;
+---
+
+<section class="tp" id="training-paths" aria-labelledby="tp-title">
+  <div class="tp-in" data-reveal>
+    <div class="tp-stage" id="tpStage">
+      <div class="tp-photo">
+        {trainingPaths.map((path, i) => (
+          <img
+            class={i === defaultPath ? 'tp-im on' : 'tp-im'}
+            data-i={i}
+            src={path.photo.src}
+            alt={path.photo.alt}
+            width={path.photo.width}
+            height={path.photo.height}
+            loading={i === defaultPath ? undefined : 'lazy'}
+          />
+        ))}
+      </div>
+      <div class="tp-clouds" aria-hidden="true"></div>
+      <div class="tp-label reveal"><span>TRAINING PATHS</span></div>
+      <div class="tp-line" aria-hidden="true"></div>
+      <ul class="tp-list reveal" style="--d:1" role="tablist" aria-label="Training paths">
+        {trainingPaths.map((path, i) => (
+          <li>
+            <button class="tp-item" type="button" role="tab" aria-selected={i === defaultPath ? 'true' : 'false'} data-i={i}>
+              <span class="tp-th"><img src={path.thumb} alt="" width="200" height="200" /></span>
+              <span class="tp-n">0{i + 1}</span>
+              <span class="tp-t">{path.menu}{path.menuNote && <i>{path.menuNote}</i>}</span>
+              <span class="tp-ar"><Icon name="arrow" stroke={2} /></span>
+            </button>
+          </li>
+        ))}
+      </ul>
+      <div class="tp-txt reveal" style="--d:2" aria-live="polite">
+        <div class="tp-count" id="tpCount">03 / 05</div>
+        <h2 id="tp-title">Glutes &amp; <em>Legs</em></h2>
+        <div class="tp-tag" id="tpTag">{trainingPaths[defaultPath].tag}</div>
+        <div class="tp-rule"></div>
+        <p id="tpDesc">{trainingPaths[defaultPath].description}</p>
+        <a class="tp-cta" href="#rutinas">VER RUTINAS <Icon name="arrow" stroke={2} /></a>
+      </div>
+      <ul class="tp-feat reveal" style="--d:3">
+        {features.map((f) => (
+          <li>
+            <Icon name={f.icon} plain />
+            <span>{f.lines[0]}{f.lines.length > 1 && <><br />{f.lines[1]}</>}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../../scripts/training-paths';
+</script>

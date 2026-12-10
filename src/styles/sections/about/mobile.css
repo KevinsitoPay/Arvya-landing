@@ -1,0 +1,57 @@
+@media (max-width: 640px) {
+  .meet h2 {
+    white-space: normal;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 50px !important;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .stats li {
+    padding: 12px 18px !important;
+    border: 1px solid #fff !important;
+    border-radius: 20px;
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.75), rgba(255, 236, 234, 0.5));
+    align-items: center;
+  }
+
+  .stats b {
+    font-size: 28px;
+    font-family: var(--serif);
+    font-variant-numeric: lining-nums;
+  }
+
+  .stats small br {
+    display: none;
+  }
+
+  .yrs {
+    width: 40%;
+    left: -2%;
+    top: 6%;
+  }
+
+  .meet {
+    padding-top: 40px !important;
+    --fade: 150px;
+  }
+
+  .meet h2 em {
+    display: block;
+  }
+
+  #meet-title {
+    font-size: 54px !important;
+  }
+
+  body .meet {
+    padding-top: 48px !important;
+  }
+}

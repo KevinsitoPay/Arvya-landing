@@ -1,0 +1,242 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 130px 0 70px;
+  isolation: isolate;
+}
+
+.hero-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 24px;
+  align-items: center;
+}
+
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(46px, 6.3vw, 100px);
+  line-height: 0.95;
+  margin: 0 0 28px;
+  letter-spacing: -0.01em;
+}
+
+h1 em {
+  white-space: nowrap;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--coral);
+  background: linear-gradient(100deg, var(--coral) 35%, #f3978c 50%, var(--coral) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s ease-in-out infinite;
+  display: inline-block;
+  padding: 0 0.1em 0.18em 0;
+  margin: 0 -0.1em -0.18em 0;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  vertical-align: baseline;
+}
+
+.visual {
+  position: relative;
+  min-height: 560px;
+  display: grid;
+  place-items: end center;
+}
+
+.photo {
+  position: relative;
+  width: 230.7%;
+  margin: -11.05% -39% -11.05% -91.7%;
+  aspect-ratio: 835/555;
+  overflow: visible;
+  transition: transform 0.6s var(--ease);
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 3%, #000 17%, #000 91%, transparent 99%),
+    linear-gradient(to bottom, transparent 0, #000 6%, #000 86%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 3%, #000 17%, #000 91%, transparent 99%),
+    linear-gradient(to bottom, transparent 0, #000 6%, #000 86%, transparent);
+  mask-composite: intersect;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo .silk {
+  height: 17%;
+  bottom: 10.6%;
+  z-index: 4;
+}
+
+.rise {
+  opacity: 0;
+  transform: translateY(26px);
+  animation: rise 0.9s var(--ease) forwards;
+  animation-delay: calc(var(--d, 0) * 120ms + 150ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hcta svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  transition: transform 0.3s var(--ease);
+}
+
+.hcta:hover svg {
+  transform: translateX(5px);
+}
+
+.hero .eyebrow {
+  color: var(--coral);
+  font-weight: 500;
+}
+
+.htxt {
+  position: relative;
+  z-index: 2;
+}
+
+.hero .lead {
+  margin-bottom: 30px;
+}
+
+.hcta {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 58px;
+  padding: 0 30px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(252, 210, 198, 0.8));
+  border: 1px solid #fff;
+  box-shadow:
+    0 18px 34px -14px rgba(221, 90, 92, 0.6),
+    inset 0 1px 0 #fff;
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s;
+  margin-bottom: 34px;
+}
+
+.hcta:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 22px 40px -14px rgba(221, 90, 92, 0.7),
+    inset 0 1px 0 #fff;
+}
+
+.perks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 500px;
+}
+
+.perks li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 0 10px;
+  position: relative;
+}
+
+.perks li + li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 4px;
+  width: 1px;
+  background: rgba(221, 90, 92, 0.2);
+}
+
+.pk-i {
+  width: 54px;
+  height: 54px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  color: var(--coral);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(252, 214, 204, 0.6));
+  border: 1px solid #fff;
+  box-shadow:
+    0 12px 24px -12px rgba(221, 90, 92, 0.5),
+    inset 0 1px 0 #fff;
+  transition: transform 0.4s var(--ease);
+}
+
+.perks li:hover .pk-i {
+  transform: translateY(-5px) rotate(-4deg);
+}
+
+.pk-i svg {
+  width: 28px;
+  height: 28px;
+}
+
+.pk-t {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.pk-t b {
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.photo picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.photo::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgba(176, 96, 100, 0.3),
+    rgba(176, 96, 100, 0.12) 55%,
+    transparent
+  );
+  filter: blur(6px);
+}

@@ -1,0 +1,20 @@
+---
+/** Hojas decorativas. Los dibujos están en src/assets/decor/. */
+import leaves1 from '../../../assets/decor/leaves-1.svg?raw';
+import leaves2 from '../../../assets/decor/leaves-2.svg?raw';
+import leaves3 from '../../../assets/decor/leaves-3.svg?raw';
+import leaves4 from '../../../assets/decor/leaves-4.svg?raw';
+import leaves5 from '../../../assets/decor/leaves-5.svg?raw';
+import leaves6 from '../../../assets/decor/leaves-6.svg?raw';
+
+const leaves = [
+  { svg: leaves1, pos: 'tl', style: 'top:-10px;left:-70px;width:min(34vw,420px);filter:blur(3.5px);opacity:.75;--o:0% 0%' },
+  { svg: leaves2, pos: 'lm', style: 'top:42%;left:-120px;width:min(24vw,300px);filter:blur(7px);opacity:.55;--o:0% 50%' },
+  { svg: leaves3, pos: 'lb', style: 'bottom:60px;left:-110px;width:min(38vw,470px);filter:blur(13px);opacity:.88;--o:0% 100%' },
+  { svg: leaves4, pos: 'tr', style: 'top:20px;right:-80px;width:min(32vw,400px);filter:blur(5px);opacity:.7;--o:100% 0%' },
+  { svg: leaves5, pos: 'rm', style: 'top:48%;right:-100px;width:min(22vw,280px);filter:blur(6px);opacity:.5;--o:100% 50%' },
+  { svg: leaves6, pos: 'rb', style: 'bottom:60px;right:-120px;width:min(36vw,450px);filter:blur(14px);opacity:.88;--o:100% 100%' },
+];
+---
+
+{leaves.map((leaf) => <div class={`veg ${leaf.pos}`} style={leaf.style} aria-hidden="true" set:html={leaf.svg} />)}

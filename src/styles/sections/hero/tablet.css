@@ -1,0 +1,132 @@
+@media (max-width: 1024px) {
+  .hero {
+    padding: 110px 0 50px;
+  }
+
+  .hero-in {
+    grid-template-columns: 1fr;
+    padding: 0 22px;
+    padding-left: var(--padx) !important;
+    padding-right: var(--padx) !important;
+    box-sizing: border-box;
+  }
+
+  .visual {
+    min-height: 0;
+    order: 2;
+  }
+
+  .photo {
+    width: 140%;
+    margin: -6.7% 0 -6.7% -26.6%;
+    overflow: visible !important;
+  }
+
+  .htxt {
+    display: contents;
+  }
+
+  .perks {
+    order: 3;
+    max-width: none;
+    margin-top: 6px;
+  }
+
+  .hcta {
+    justify-self: start;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start !important;
+  }
+
+  .hero-in .eyebrow,
+  .hero-in h1,
+  .hero-in .lead {
+    text-align: left !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .perks li {
+    text-align: left !important;
+    display: grid !important;
+    grid-template-columns: 46px 1fr;
+    align-items: center;
+    gap: 12px !important;
+    justify-items: start;
+  }
+
+  .perks li .pk-i {
+    margin: 0 !important;
+    grid-row: span 2;
+  }
+
+  .pk-t {
+    text-align: left !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .photo img {
+    filter: drop-shadow(0 10px 14px rgba(170, 90, 96, 0.16)) !important;
+  }
+
+  .photo::after {
+    left: 8%;
+    right: 2%;
+    bottom: 1%;
+    height: 12%;
+  }
+
+  .photo .silk {
+    display: block !important;
+    left: -12% !important;
+    right: -12% !important;
+    width: 124% !important;
+    height: 24% !important;
+    bottom: -9% !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .hero h1 {
+    font-size: clamp(66px, 10vw, 96px) !important;
+    line-height: 0.98 !important;
+  }
+
+  .hero .lead {
+    font-size: 18px !important;
+    line-height: 1.55 !important;
+    max-width: 58ch;
+  }
+
+  .hcta {
+    font-size: 15px !important;
+  }
+
+  .photo {
+    width: 94% !important;
+    margin: 10px auto 0 3% !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  body .hero {
+    padding-bottom: var(--sec) !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  body .hero .perks {
+    align-items: flex-start !important;
+  }
+
+  body .hero .perks li {
+    align-items: flex-start !important;
+    align-self: flex-start;
+  }
+}

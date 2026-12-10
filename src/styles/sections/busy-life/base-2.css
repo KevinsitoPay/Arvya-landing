@@ -1,0 +1,152 @@
+.mood p {
+  margin: 0 0 10px;
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.stars {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.star {
+  width: 19%;
+  aspect-ratio: 1;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.3s var(--ease);
+}
+
+.star svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: #f5b6bd;
+  stroke: #f5b6bd;
+  stroke-width: 2.8;
+  stroke-linejoin: round;
+  transition:
+    fill 0.25s,
+    stroke 0.25s,
+    filter 0.25s;
+}
+
+.star .f {
+  fill: #9b4a58;
+  stroke: none;
+}
+
+.star .m {
+  fill: none;
+  stroke: #9b4a58;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+
+.star:hover {
+  transform: translateY(-4px) scale(1.1);
+}
+
+.star[aria-checked="true"] {
+  transform: translateY(-5px) scale(1.18);
+}
+
+.star[aria-checked="true"] svg {
+  fill: var(--coral);
+  stroke: var(--coral);
+  filter: drop-shadow(0 6px 8px rgba(221, 90, 92, 0.4));
+}
+
+.thanks {
+  min-height: 16px;
+  margin: 8px 0 0;
+  font-size: 10px;
+  color: #c9474d;
+}
+
+.tabs {
+  margin: auto -16px 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 8px 6px 14px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 9px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px 0;
+  min-height: 44px;
+  transition:
+    color 0.2s,
+    transform 0.25s var(--ease);
+}
+
+.tab svg {
+  width: 18px;
+  height: 18px;
+}
+
+.tab:hover {
+  transform: translateY(-2px);
+}
+
+.tab[aria-current="true"] {
+  color: var(--coral);
+}
+
+.app-logo img {
+  display: block;
+  height: 20px;
+  width: auto;
+  margin: 0 auto;
+}
+
+.busy .bsub {
+  font-weight: 700;
+  font-size: clamp(18px, 1.7vw, 25px);
+  line-height: 1.25;
+  margin: 0 0 14px;
+  max-width: 540px;
+  color: var(--ink);
+}
+
+.busy p.strong {
+  color: var(--coral);
+  font-weight: 700;
+}
+
+h2 span {
+  display: inline-block;
+  padding: 0 0.1em 0.18em 0;
+  margin: 0 -0.1em -0.18em 0;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  vertical-align: baseline;
+}
+
+body .busy {
+  padding-top: var(--sec) !important;
+  padding-bottom: var(--sec) !important;
+}
+
+body .busy .eyebrow {
+  margin-bottom: var(--eg) !important;
+}
+
+body .busy h2 {
+  margin-bottom: var(--hg) !important;
+}

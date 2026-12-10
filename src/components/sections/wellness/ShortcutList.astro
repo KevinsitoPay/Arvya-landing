@@ -1,0 +1,25 @@
+---
+/** Lista de accesos que reemplaza a las tarjetas en celular. */
+import Icon from '../../ui/Icon.astro';
+
+const shortcuts = [
+  { icon: 'dumbbell', stroke: 1.5, title: 'Glúteos & piernas', text: 'Entrenamiento del día' },
+  { icon: 'lotus', stroke: 1.5, title: 'Respira y suelta', text: 'Meditación guiada' },
+  { icon: 'smile', stroke: 1.6, title: 'Mood Check-in', text: '¿Cómo te sientes hoy?' },
+  { icon: null, stroke: 1.5, title: 'Mi progreso', text: '68% de la semana' },
+] as const;
+---
+
+<ul class="wl reveal" style="--d:3">
+  {shortcuts.map((s) => (
+    <li>
+      <button type="button">
+        <span class="wl-i">
+          {s.icon ? <Icon name={s.icon} stroke={s.stroke} /> : <span class="ring" aria-hidden="true" />}
+        </span>
+        <span class="wl-t"><b>{s.title}</b><span>{s.text}</span></span>
+        <Icon name="chevronRight" />
+      </button>
+    </li>
+  ))}
+</ul>

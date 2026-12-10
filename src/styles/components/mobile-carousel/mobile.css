@@ -1,0 +1,82 @@
+@media (max-width: 640px) {
+  .mbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 26px 0 20px;
+    --c: var(--coral);
+    --t: #1f1b1b;
+  }
+
+  .mbar b {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--t);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .mbar .md {
+    display: flex;
+    gap: 6px;
+    margin-right: auto;
+  }
+
+  .mbar .md i {
+    width: 24px;
+    height: 4px;
+    border-radius: 4px;
+    background: rgba(60, 50, 50, 0.16);
+    transition: background 0.3s;
+  }
+
+  .mbar .md i.on {
+    background: var(--c);
+  }
+
+  .mbar button {
+    width: 48px;
+    height: 48px;
+    flex: none;
+    border-radius: 50%;
+    border: 1px solid var(--c);
+    background: transparent;
+    color: var(--c);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition:
+      opacity 0.3s,
+      transform 0.2s;
+  }
+
+  .mbar button:active {
+    transform: scale(0.94);
+  }
+
+  .mbar button:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+
+  .mbar svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .steps .mbar {
+    --c: var(--green);
+    --t: var(--green);
+  }
+
+  .wxc .mnum {
+    display: block;
+    font-family: var(--serif);
+    font-size: 62px;
+    font-weight: 600;
+    line-height: 0.85;
+    margin-bottom: 12px;
+    color: var(--coral);
+  }
+}

@@ -1,0 +1,56 @@
+@media (max-width: 1024px) {
+  .nav-in {
+    padding: 0 22px;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 16px;
+    right: 16px;
+    flex-direction: column;
+    gap: 0;
+    background: rgba(255, 248, 244, 0.96);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(221, 90, 92, 0.18);
+    padding: 10px 22px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.3s var(--ease);
+  }
+
+  .menu.open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .menu a {
+    display: block;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(221, 90, 92, 0.12);
+  }
+
+  .menu li:last-child a {
+    border: 0;
+  }
+
+  .logo img {
+    height: 28px;
+  }
+
+  .logo small {
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+}

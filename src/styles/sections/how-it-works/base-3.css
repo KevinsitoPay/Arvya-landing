@@ -1,0 +1,24 @@
+.cap p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4f6055;
+  max-width: 230px;
+}
+
+body .steps {
+  padding-top: var(--sec) !important;
+  padding-bottom: var(--sec) !important;
+}
+
+body .steps-head .eyebrow {
+  margin-bottom: var(--eg) !important;
+}
+
+body .steps-head h2 {
+  margin-bottom: var(--hg) !important;
+}
+
+body .steps .steps-head {
+  margin-bottom: 48px !important;
+}

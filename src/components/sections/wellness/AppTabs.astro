@@ -1,0 +1,19 @@
+---
+import Icon from '../../ui/Icon.astro';
+
+const tabs = [
+  { icon: 'homeAlt', label: 'Inicio' },
+  { icon: 'barsAlt', label: 'Progreso' },
+  { icon: 'lotus', label: 'Mind' },
+  { icon: 'apple', label: 'Nutrición' },
+  { icon: 'userAlt', label: 'Yo' },
+] as const;
+---
+
+<nav class="wtabs reveal" style="--d:5" aria-label="Secciones de la app">
+  {tabs.map((tab, i) => (
+    <button type="button" class="wtab" aria-current={i === 0 ? 'true' : undefined}>
+      <Icon name={tab.icon} stroke={1.5} /><span>{tab.label}</span>
+    </button>
+  ))}
+</nav>

@@ -1,0 +1,25 @@
+---
+import Icon from '../../ui/Icon.astro';
+import StepCard from './StepCard.astro';
+import { periods, progressStats } from '../../../data/howItWorks';
+
+const first = periods[0];
+const weekDays = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+---
+
+<StepCard number="03" delay={4} index={2} depth={-6} title="Avanza a tu ritmo" text="Sigue tu progreso y construye hábitos reales y sostenibles.">
+  <p class="st">Tu progreso</p>
+  <div class="stabs" role="tablist" aria-label="Periodo">
+    {periods.map((period, i) => (
+      <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-per={i}>{period.tab}</button>
+    ))}
+  </div>
+  <div class="chart" id="chart" aria-hidden="true">
+    {first.bars.map((height, i) => <span class="bar" style={`--h:${height}%;--k:${i}`}></span>)}
+  </div>
+  <div class="days7" aria-hidden="true">{weekDays.map((day) => <span>{day}</span>)}</div>
+  {progressStats.map((stat, i) => (
+    <div class="stat"><Icon name={stat.icon} /> {stat.label} <b id={`s${i + 1}`}>{first.stats[i]}</b></div>
+  ))}
+  <button class="gbtn ghost" type="button">Ver más detalles <Icon name="arrow" stroke={2} style="width:13px;height:13px" /></button>
+</StepCard>

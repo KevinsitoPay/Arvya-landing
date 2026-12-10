@@ -1,0 +1,16 @@
+@media (min-width: 641px) and (max-width: 1024px) {
+  .eyebrow {
+    font-size: 13px !important;
+  }
+
+  section p.body {
+    font-size: 17px !important;
+    line-height: 1.6 !important;
+    max-width: 60ch;
+  }
+
+  .join,
+  .cta-coral {
+    font-size: 15px !important;
+  }
+}

@@ -1,0 +1,45 @@
+@media (max-width: 640px) {
+  .ft-cols {
+    grid-template-columns: 1fr;
+    gap: 0;
+    border-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .fcol {
+    border-bottom: 1px solid rgba(221, 90, 92, 0.2);
+  }
+
+  .fcol summary {
+    cursor: pointer;
+    padding: 18px 0;
+  }
+
+  .fcol summary svg {
+    display: block;
+  }
+
+  .fcol[open] summary svg {
+    transform: rotate(180deg);
+  }
+
+  .fcol ul {
+    margin: 0 0 14px;
+  }
+
+  .ft-bot {
+    font-size: 11.5px;
+    flex-direction: column;
+  }
+
+  .foot .waves {
+    -webkit-mask-image: linear-gradient(
+      180deg,
+      transparent 0,
+      #000 190px,
+      #000 calc(100% - 190px),
+      transparent 100%
+    );
+    mask-image: linear-gradient(180deg, transparent 0, #000 190px, #000 calc(100% - 190px), transparent 100%);
+  }
+}

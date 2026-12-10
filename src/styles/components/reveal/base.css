@@ -1,0 +1,29 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s var(--ease),
+    transform 0.9s var(--ease);
+  transition-delay: calc(var(--d, 0) * 120ms);
+}
+
+.in .reveal,
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.in .js-pill.reveal {
+  transform: translateX(-50%);
+}
+
+.js-pill.reveal {
+  transform: translate(-50%, 20px);
+}

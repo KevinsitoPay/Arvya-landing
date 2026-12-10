@@ -1,0 +1,30 @@
+---
+import Icon from '../../ui/Icon.astro';
+import StepCard from './StepCard.astro';
+import { plans, planRowIcons } from '../../../data/howItWorks';
+
+const first = plans[0];
+---
+
+<StepCard number="02" delay={3} index={1} depth={6} title="Creamos tu plan" text="Diseñamos una rutina completa adaptada a ti.">
+  <p class="st">Tu plan de hoy</p>
+  <div class="stabs" role="tablist" aria-label="Tipo de plan">
+    {plans.map((plan, i) => (
+      <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-plan={i}>{plan.tab}</button>
+    ))}
+  </div>
+  <div class="vid">
+    <img src="/assets/hero.webp?v=26" alt="" loading="lazy" />
+    <div><b id="vt">{first.title}</b><span id="vs">{first.meta}</span></div>
+    <i aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M2 1v8l7-4z" /></svg></i>
+  </div>
+  <ul class="rows" id="rows">
+    {first.rows.map((row, i) => (
+      <li>
+        <Icon name={planRowIcons[i]} />
+        <span>{row}</span>
+        <span class="ch"><Icon name="chevronRight" stroke={2} sharp /></span>
+      </li>
+    ))}
+  </ul>
+</StepCard>

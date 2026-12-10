@@ -1,0 +1,69 @@
+.qa-p {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s var(--ease);
+}
+
+.qi.open .qa-p {
+  grid-template-rows: 1fr;
+}
+
+.qa-p > div {
+  overflow: hidden;
+}
+
+.qa-p p {
+  margin: 0;
+  padding: 0 30px 24px;
+  font-size: clamp(13px, 1.15vw, 15px);
+  line-height: 1.55;
+  color: #3f3434;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.4s 0.1s,
+    transform 0.4s 0.1s;
+}
+
+.qi.open .qa-p p {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq h2 em {
+    animation: none;
+  }
+
+  .qa-p,
+  .qa-p p {
+    transition: none;
+  }
+}
+
+.faq-end {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(80px, 11vw, 170px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.qx {
+  display: inline;
+}
+
+body .faq {
+  padding-top: var(--sec) !important;
+  padding-bottom: var(--sec) !important;
+}
+
+body .faq .eyebrow {
+  margin-bottom: var(--eg) !important;
+}
+
+body .faq h2 {
+  margin-bottom: var(--hg) !important;
+}

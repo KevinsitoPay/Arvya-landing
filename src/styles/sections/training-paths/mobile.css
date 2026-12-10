@@ -1,0 +1,136 @@
+@media (max-width: 640px) {
+  .tp-stage {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .tp-photo {
+    order: 3;
+    min-height: 0;
+    width: calc(100% + 40px);
+    margin: -6px -20px -40px;
+    height: 300px !important;
+  }
+
+  .tp-label {
+    order: 1;
+  }
+
+  .tp-txt {
+    order: 2;
+  }
+
+  .tp-list {
+    order: 4;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .tp-feat {
+    order: 5;
+    position: relative;
+    z-index: 4;
+    display: flex;
+    gap: 0;
+  }
+
+  .tp-item {
+    padding: 4px 14px 4px 4px;
+    min-height: 46px;
+  }
+
+  .tp-ar {
+    display: grid;
+  }
+
+  .tp-t i {
+    display: inline;
+    margin-left: 6px;
+  }
+
+  .tp-feat svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .tp-photo img {
+    object-position: 60% 0;
+  }
+
+  .tp-feat li {
+    font-size: 10.5px;
+    padding: 0 4px;
+  }
+
+  .tp-feat li + li:before {
+    display: block;
+  }
+
+  .tp-photo .tp-im {
+    object-fit: contain;
+    object-position: 50% 100%;
+  }
+
+  .tp-txt h2 {
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 46px !important;
+    font-weight: 600;
+  }
+
+  .tp-cta {
+    margin: 0 auto;
+    display: inline-flex !important;
+    width: auto !important;
+  }
+
+  .tp-th {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .tp-t {
+    font-size: 12px !important;
+  }
+
+  #tp-title {
+    font-size: 50px !important;
+  }
+
+  .tp {
+    --fade: 150px;
+    --ch: 26%;
+    background: linear-gradient(
+      180deg,
+      rgba(196, 219, 242, 0) 0,
+      rgba(196, 219, 242, 0.22) 3%,
+      rgba(196, 219, 242, 0.65) 8%,
+      #c2dbf3 14%,
+      #cfe0f3 21%,
+      #e9e1ec 34%,
+      #f7dbdc 48%,
+      #fadad4 62%,
+      rgba(250, 224, 220, 0.55) 80%,
+      rgba(250, 230, 226, 0) 100%
+    ) !important;
+  }
+
+  body .tp .tp-in {
+    padding-bottom: 112px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  body .tp-feat li {
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+  }
+
+  body .tp-feat li span {
+    font-size: 9.5px !important;
+  }
+}

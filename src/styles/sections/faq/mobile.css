@@ -1,0 +1,118 @@
+@media (max-width: 640px) {
+  .faq h2 {
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1d1818;
+    font-size: 44px !important;
+    margin-bottom: 14px;
+    font-weight: 600;
+    text-align: left !important;
+  }
+
+  .faq .lead {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #2c2525;
+  }
+
+  .faq {
+    padding-top: 40px !important;
+  }
+
+  .qx {
+    display: none;
+  }
+
+  .qi > button {
+    padding: 13px 18px !important;
+    font-size: 15px !important;
+    font-weight: 500;
+  }
+
+  .qa {
+    gap: 10px !important;
+  }
+
+  .news {
+    display: grid !important;
+    grid-template-columns: 48px 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 14px !important;
+  }
+
+  .news .mi {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  .news h3 {
+    font-size: 18px !important;
+    margin: 0 0 8px !important;
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .nrow {
+    display: flex !important;
+    gap: 6px;
+    grid-column: 1/-1;
+  }
+
+  .nrow input {
+    min-width: 0;
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+    flex: 1 1 auto !important;
+    width: auto !important;
+  }
+
+  .nrow button {
+    font-size: 12px !important;
+    white-space: nowrap;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    padding: 10px 12px !important;
+  }
+
+  .faq .eyebrow {
+    text-align: left !important;
+    max-width: 210px;
+    font-weight: 700;
+    color: #2c2525;
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+    margin: 0 0 12px !important;
+    justify-content: flex-start;
+  }
+
+  .news form {
+    display: contents;
+  }
+
+  .nmsg {
+    grid-column: 1/-1;
+  }
+
+  .nrow input::placeholder {
+    font-size: 12px;
+  }
+
+  #faq-title {
+    font-size: 44px !important;
+  }
+
+  .faq-end {
+    display: none !important;
+  }
+
+  .faq .faq-in {
+    row-gap: 0 !important;
+    gap: 0 !important;
+  }
+
+  .faq .qa {
+    margin-top: 32px !important;
+  }
+}

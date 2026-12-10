@@ -1,0 +1,24 @@
+---
+/** Marco común de cada paso: número, teléfono y texto. */
+interface Props {
+  number: string;
+  delay: number;
+  index: number;
+  depth: number;
+  title: string;
+  text: string;
+}
+
+const { number, delay, index, depth, title, text } = Astro.props;
+---
+
+<div class="col reveal" style={`--d:${delay};--i:${index}`} data-depth={depth}>
+  <div class="num">{number}</div>
+  <div class="sphone">
+    <div class="sscreen">
+      <span class="stime">9:41</span>
+      <slot />
+    </div>
+  </div>
+  <div class="cap"><h3>{title}</h3><p>{text}</p></div>
+</div>

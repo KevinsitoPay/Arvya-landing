@@ -1,0 +1,38 @@
+---
+import Icon from '../ui/Icon.astro';
+import Waves from '../ui/Waves.astro';
+
+const programs = [
+  { image: '/assets/prog1.webp?v=11', alt: 'Mujer haciendo sentadilla con barra', icon: 'dumbbell', title: 'Grow Lower', text: 'Fuerza y masa en glúteos y piernas.', plus: true },
+  { image: '/assets/prog2.webp?v=11', alt: 'Mujer entrenando brazos con mancuerna', icon: 'arm', title: 'Sculpt Upper', text: 'Brazos, hombros y espalda definidos.', plus: true },
+  { image: '/assets/prog3.webp?v=11', alt: 'Mujer sosteniendo un disco de pesas', icon: 'calendar', title: 'Build The Habit', text: '21 días para crear hábitos duraderos.', plus: false },
+] as const;
+---
+
+<section class="jsec" id="reto" aria-labelledby="js-title">
+  <Waves />
+  <div class="js-in" data-reveal>
+    <div class="js-txt">
+      <p class="eyebrow ln reveal">Últimos lugares disponibles</p>
+      <h2 id="js-title" class="reveal" style="--d:1">No te quedes <em>fuera.</em></h2>
+      <p class="body reveal" style="--d:2">Súmate a nuestro reto Grow&nbsp;Lower, Sculpt&nbsp;Upper.</p>
+      <div class="spots reveal" style="--d:3">
+        <Icon name="community" stroke={1.5} />
+        <span><small>Solo nos quedan</small><b>12 lugares disponibles</b></span>
+      </div>
+      <a class="cta-coral reveal" style="--d:4" href="#cuestionario">¡Quiero inscribirme! <Icon name="arrow" /></a>
+    </div>
+    <div class="js-cards">
+      <div class="js-grid">
+        {programs.map((p, i) => (
+          <article class="jcard reveal" style={`--d:${i + 1}`}>
+            <div class="ph"><img src={p.image} alt={p.alt} width="384" height="352" loading="lazy" /></div>
+            <div class="jb"><Icon name={p.icon} stroke={1.5} /><h3>{p.title}</h3><p>{p.text}</p></div>
+            {p.plus && <span class="plus" aria-hidden="true"><Icon name="plus" stroke={2} /></span>}
+          </article>
+        ))}
+      </div>
+      <p class="js-pill reveal" style="--d:4">Un solo programa, tres enfoques</p>
+    </div>
+  </div>
+</section>

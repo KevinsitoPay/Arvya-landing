@@ -1,0 +1,19 @@
+@media (min-width: 1025px) and (max-width: 1240px) {
+  body #nav a,
+  body #nav button {
+    white-space: nowrap;
+  }
+
+  body #nav ul {
+    gap: 16px !important;
+  }
+
+  body #nav ul a {
+    letter-spacing: 0.06em !important;
+    font-size: 12px !important;
+  }
+
+  body #nav [class*="logo"] small {
+    display: none !important;
+  }
+}

@@ -1,0 +1,52 @@
+---
+import Icon from '../ui/Icon.astro';
+import TestimonialSilk from '../decor/TestimonialSilk.astro';
+import { testimonials } from '../../data/testimonials';
+---
+
+<section class="tst" id="testimonios" aria-labelledby="tst-title">
+  <div class="tst-in" data-reveal>
+    <div class="tstage">
+      <TestimonialSilk />
+      <div class="tst-photo reveal" style="--d:2">
+        <picture>
+          <source media="(max-width:640px)" srcset="/assets/testi-top.webp?v=1" />
+          <source media="(min-width:641px)" srcset="/assets/testi-full.webp?v=6" width="2876" height="1768" />
+          <img src="/assets/testi-clean.webp?v=1" alt="Mujer estirando en una postura de yoga lateral" width="2796" height="933" loading="lazy" />
+        </picture>
+      </div>
+      <div class="tst-txt">
+        <div class="eyebrow reveal">HISTORIAS REALES</div>
+        <h2 id="tst-title" class="reveal" style="--d:1">Strong women.<br /><em>Different journeys.</em></h2>
+        <p class="body reveal" style="--d:2">
+          Cada mujer vive su propio proceso. Conoce las historias de quienes han encontrado en ARVYA una forma de cuidarse, reconectar consigo mismas y crecer <b>desde adentro hacia afuera.</b>
+        </p>
+      </div>
+      <div class="tcards reveal" style="--d:3" id="tcards">
+        {testimonials.map((t) => (
+          <article class="tcard">
+            <div class="tc-body">
+              <div class="tc-head">
+                <img class="tc-av" src={t.avatar} alt="" width="96" height="96" />
+                <p class="tc-who"><b>{t.name}</b><span>{t.time}</span></p>
+              </div>
+              <div class="tc-qw"><span class="tq" aria-hidden="true">“</span><p class="tc-q">{t.quote}</p></div>
+              <div class="tstars" role="img" aria-label="5 de 5 estrellas">
+                {Array.from({ length: 5 }, () => <Icon name="star" plain />)}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+    <div class="tst-nav">
+      <span class="dots" id="tDots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+      <button type="button" id="tstPrev" aria-label="Anterior"><Icon name="chevronLeft" stroke={2} /></button>
+      <button type="button" id="tstNext" aria-label="Siguiente"><Icon name="chevronRight" stroke={2} /></button>
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../../scripts/testimonials';
+</script>
