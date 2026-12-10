@@ -2,11 +2,6 @@
   .xb {
     grid-template-columns: 1fr;
     row-gap: 6px;
-    padding: 6px 10px 6px 14px;
-  }
-
-  .xb h3 br {
-    display: block;
   }
 
   .xnav {
@@ -14,15 +9,6 @@
   }
 
   .xnav button {
-    display: none;
-  }
-
-  .xph {
-    border-radius: 18px 46% 46% 18px/18px 50% 50% 18px;
-    width: 36% !important;
-  }
-
-  .xb p {
     display: none;
   }
 
@@ -36,8 +22,6 @@
     letter-spacing: -0.01em;
     line-height: 1;
     color: #1d1818;
-    font-size: 46px;
-    margin-bottom: 16px;
     font-weight: 600;
   }
 
@@ -53,7 +37,6 @@
   }
 
   .xb h3 {
-    font-size: 21px !important;
     font-weight: 600;
   }
 
@@ -92,35 +75,12 @@
     flex-direction: column !important;
     align-items: stretch !important;
     text-align: left;
-    border-radius: 24px !important;
     overflow: hidden;
-    color: #fff;
     transform: none !important;
   }
 
   .wxc .xcard {
     padding: 0 !important;
-    background: linear-gradient(
-      170deg,
-      rgba(255, 255, 255, 0.82),
-      rgba(255, 236, 232, 0.62) 55%,
-      rgba(255, 224, 219, 0.6)
-    ) !important;
-    border: 1px solid rgba(255, 255, 255, 0.95) !important;
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
-    box-shadow:
-      0 22px 34px -24px rgba(200, 90, 96, 0.6),
-      inset 0 1px 0 #fff !important;
-    color: var(--ink);
-  }
-
-  .wxc .xcard[data-i="1"] {
-    background: #7c3a40 !important;
-  }
-
-  .wxc .xcard[data-i="2"] {
-    background: #8d5f52 !important;
   }
 
   .wxc .xcard .xb {
@@ -187,12 +147,6 @@
   }
 
   .wxc .xcard[data-i] {
-    background: linear-gradient(
-      170deg,
-      rgba(255, 255, 255, 0.82),
-      rgba(255, 236, 232, 0.62) 55%,
-      rgba(255, 224, 219, 0.6)
-    ) !important;
     border: 1px solid rgba(255, 255, 255, 0.95) !important;
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
@@ -200,12 +154,6 @@
       0 22px 34px -24px rgba(200, 90, 96, 0.6),
       inset 0 1px 0 #fff !important;
     color: var(--ink);
-  }
-}
-
-@media (max-width: 360px) {
-  body .wxc h2 {
-    font-size: 36px !important;
   }
 }
 

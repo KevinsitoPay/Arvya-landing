@@ -207,7 +207,6 @@
 
 #ch-title {
   padding: 0 0.1em 0.18em 0;
-  margin-bottom: calc(var(--chmb, 16px) - 0.18em);
 }
 
 body .challenge {

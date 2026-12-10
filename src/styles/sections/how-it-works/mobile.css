@@ -44,10 +44,6 @@
     background: rgba(255, 255, 255, 0.75);
   }
 
-  .steps .steps-head {
-    margin-bottom: 0 !important;
-  }
-
   .steps .cols > .col:nth-child(2) {
     background: #3c5a49;
   }
@@ -108,7 +104,6 @@
   }
 
   .steps {
-    padding-bottom: 52px !important;
     background: linear-gradient(
       180deg,
       rgba(244, 237, 226, 0) 0,

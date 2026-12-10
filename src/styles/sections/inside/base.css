@@ -57,16 +57,10 @@
     transform 0.5s var(--ease),
     box-shadow 0.5s var(--ease);
   border-radius: 999px 999px 30px 30px;
-  background: linear-gradient(180deg, rgba(255, 246, 244, 0.95), rgba(255, 236, 232, 0.9));
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow:
-    0 30px 50px -30px rgba(200, 90, 96, 0.55),
-    inset 0 1px 0 #fff;
 }
 
 .xcard.on {
   transform: translateY(-8px);
-  box-shadow: 0 36px 60px -30px rgba(221, 90, 92, 0.7);
 }
 
 .xph {

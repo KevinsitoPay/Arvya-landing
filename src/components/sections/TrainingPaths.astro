@@ -34,7 +34,6 @@ const features = [
           <li>
             <button class="tp-item" type="button" role="tab" aria-selected={i === defaultPath ? 'true' : 'false'} data-i={i}>
               <span class="tp-th"><img src={path.thumb} alt="" width="200" height="200" /></span>
-              <span class="tp-n">0{i + 1}</span>
               <span class="tp-t">{path.menu}{path.menuNote && <i>{path.menuNote}</i>}</span>
               <span class="tp-ar"><Icon name="arrow" stroke={2} /></span>
             </button>
@@ -42,7 +41,6 @@ const features = [
         ))}
       </ul>
       <div class="tp-txt reveal" style="--d:2" aria-live="polite">
-        <div class="tp-count" id="tpCount">03 / 05</div>
         <h2 id="tp-title">Glutes &amp; <em>Legs</em></h2>
         <div class="tp-tag" id="tpTag">{trainingPaths[defaultPath].tag}</div>
         <div class="tp-rule"></div>

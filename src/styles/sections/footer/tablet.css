@@ -70,7 +70,6 @@
   }
 
   .ft-in .cta-coral {
-    margin-left: 0 !important;
     margin-right: 0 !important;
     align-self: flex-start !important;
   }
@@ -90,10 +89,6 @@
   .ft-cta .cta-coral,
   .ft-brand .rule {
     margin-left: 0 !important;
-  }
-
-  .ft-soc {
-    justify-content: flex-start !important;
   }
 }
 

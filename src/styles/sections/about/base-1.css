@@ -69,21 +69,10 @@
   max-width: 560px;
 }
 
-.meet-txt p b {
-  font-weight: 600;
-  color: #c9474d;
-}
-
-.meet-txt p strong {
-  font-style: italic;
-  font-weight: 600;
-}
-
 .sign {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-top: 26px;
   font-size: 10.5px;
   letter-spacing: 0.16em;
   color: #7d6a68;

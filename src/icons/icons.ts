@@ -84,10 +84,6 @@ export const icons = {
     viewBox: "0 0 24 24",
     body: "<path d=\"m6 9 6 6 6-6\"></path>",
   },
-  play: {
-    viewBox: "0 0 10 10",
-    body: "<path d=\"M2 1v8l7-4z\"></path>",
-  },
   crosshair: {
     viewBox: "0 0 24 24",
     body: "<circle cx=\"12\" cy=\"12\" r=\"3\"></circle><path d=\"M12 3v3M12 18v3M3 12h3M18 12h3\"></path>",

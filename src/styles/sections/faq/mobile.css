@@ -3,8 +3,6 @@
     letter-spacing: -0.01em;
     line-height: 1;
     color: #1d1818;
-    font-size: 44px !important;
-    margin-bottom: 14px;
     font-weight: 600;
     text-align: left !important;
   }
@@ -14,10 +12,6 @@
     line-height: 1.5;
     font-weight: 500;
     color: #2c2525;
-  }
-
-  .faq {
-    padding-top: 40px !important;
   }
 
   .qx {

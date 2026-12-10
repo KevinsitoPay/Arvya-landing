@@ -95,30 +95,17 @@
     letter-spacing: -0.01em;
     line-height: 1;
     color: #1d1818;
-    font-size: 46px;
-    margin-bottom: 14px;
     font-weight: 600;
   }
 
   .wx .body {
-    font-size: 15px;
-    line-height: 1.5;
     font-weight: 500;
     color: #2c2525;
   }
 
-  .wx {
-    padding-top: 40px !important;
-    padding-bottom: 40px !important;
-  }
-
   .wx .join {
-    width: auto !important;
     display: inline-flex !important;
     padding: 14px 22px !important;
-    font-size: 13px !important;
-    letter-spacing: 0.04em !important;
-    gap: 12px;
   }
 
   .wx .join svg {

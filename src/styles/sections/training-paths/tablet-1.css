@@ -103,19 +103,9 @@
     height: 46px;
   }
 
-  .tp-n {
-    font-size: 11px;
-    width: auto;
-  }
-
   .tp-ar {
     width: 24px;
     height: 24px;
-  }
-
-  .tp-count {
-    font-size: 11px;
-    margin-bottom: 12px;
   }
 
   .tp-txt h2 {
@@ -196,15 +186,6 @@
 
   .tp-feat li:nth-child(3):before {
     display: block;
-  }
-
-  .tp-photo img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 0;
   }
 
   .tp-list > li {

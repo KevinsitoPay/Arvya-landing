@@ -4,8 +4,6 @@
     letter-spacing: -0.01em;
     line-height: 1;
     color: #1d1818;
-    font-size: 48px !important;
-    margin-bottom: 14px;
     font-weight: 600;
   }
 
@@ -70,14 +68,9 @@
     align-self: stretch;
   }
 
-  .jsec {
-    padding-top: 40px !important;
-  }
-
   .jsec .eyebrow.ln {
     justify-content: flex-start !important;
     max-width: 220px;
-    text-align: left;
     line-height: 1.5;
   }
 

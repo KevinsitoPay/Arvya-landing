@@ -35,10 +35,6 @@
   .steps-head {
     text-align: left !important;
   }
-
-  .steps-head .sub2 {
-    margin-left: 0 !important;
-  }
 }
 
 @media (min-width: 641px) and (max-width: 1024px) {
@@ -60,9 +56,6 @@
 }
 
 @media (min-width: 641px) and (max-width: 1024px) {
-  .steps .steps-head {
-    margin-bottom: 40px !important;
-  }
 
   .steps .cols {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;

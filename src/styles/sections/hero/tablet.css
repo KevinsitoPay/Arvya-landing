@@ -55,7 +55,6 @@
     text-align: left !important;
     display: grid !important;
     grid-template-columns: 46px 1fr;
-    align-items: center;
     gap: 12px !important;
     justify-items: start;
   }

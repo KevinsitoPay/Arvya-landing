@@ -28,7 +28,6 @@ function select(index: number) {
     paintTitle(path.title);
     $('#tpTag').textContent = path.tag;
     $('#tpDesc').textContent = path.description;
-    $('#tpCount').textContent = `0${index + 1} / 0${total}`;
     stage.classList.remove('sw');
     section.classList.remove('sw');
   }, 330);

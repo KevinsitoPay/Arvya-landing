@@ -26,7 +26,6 @@
   padding: clamp(60px, 8vw, 120px) 40px clamp(40px, 5vw, 70px);
   container-type: inline-size;
   z-index: 2;
-  padding-bottom: var(--fade) !important;
 }
 
 .tp-stage {
@@ -157,14 +156,6 @@
   display: block;
 }
 
-.tp-n {
-  font-size: max(10px, 1.1cqw);
-  width: 1.8cqw;
-  color: var(--ink);
-  font-weight: 600;
-  display: none !important;
-}
-
 .tp-t {
   flex: 1;
   white-space: nowrap;
@@ -231,13 +222,4 @@
 .tp-stage.sw .tp-txt {
   opacity: 0;
   transform: translateY(8px);
-}
-
-.tp-count {
-  font-size: max(10px, 1.1cqw);
-  margin-bottom: 1.3cqw;
-  color: var(--coral);
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  display: none !important;
 }

@@ -8,27 +8,12 @@
 
   .tst-photo {
     -webkit-mask-composite: source-over !important;
-    -webkit-mask-image: none !important;
     left: 1.5% !important;
     top: -1px !important;
     width: 108.5% !important;
     height: auto !important;
     z-index: 0;
-    mask-image:
-      linear-gradient(90deg, #000 93%, transparent 99.5%), linear-gradient(180deg, #000 80%, transparent 92%) !important;
     mask-composite: intersect !important;
-  }
-
-  .tcard {
-    top: 64% !important;
-    min-height: 300px;
-    justify-content: center !important;
-    padding: 30px 32px !important;
-    background: linear-gradient(155deg, #fff, #fff8f7 55%, #fff0f0) !important;
-  }
-
-  .tst p.body {
-    max-width: 40ch;
   }
 
   .tst-photo picture {
